@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="app.title">PhytoMedic - AI Plant Health Intelligence</title>
+    <meta name="description"
+        content="PhytoMedic is an AI-powered agricultural diagnosis platform for real-time crop disease classification using Hybrid CNN-Transformers.">
+
+    <!-- Google Fonts (Plus Jakarta Sans, Outfit, Noto Sans Devanagari) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body>
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="brand">
+                <div class="brand-icon">
+                    <i data-lucide="leaf"></i>
+                    <div class="pulse-dot"></div>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">Phyto<span class="highlight">Medic</span></span>
+                    <span class="brand-tagline" data-i18n="app.tagline">AI Plant Health Intelligence</span>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="#diagnosis-section" class="nav-link active">
+                    <i data-lucide="scan-line"></i>
+                    <span data-i18n="nav.diagnose">Diagnose</span>
+                </a>
+                <a href="#crops-section" class="nav-link">
+                    <i data-lucide="sprout"></i>
+                    <span data-i18n="nav.crops">Crops</span>
+                </a>
+                <a href="#knowledge-section" class="nav-link">
+                    <i data-lucide="book-open"></i>
+                    <span data-i18n="nav.guide">Disease Guide</span>
+                </a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Language Switcher -->
+                <div class="language-switcher" id="language-switcher" aria-label="Language selector">
+                    <button type="button" class="lang-btn active" data-lang="en" id="lang-btn-en">English</button>
+                    <span class="lang-divider">|</span>
+                    <button type="button" class="lang-btn" data-lang="mr" id="lang-btn-mr">मराठी</button>
+                </div>
+
+                <!-- Server Status Pill -->
+                <div class="server-status-pill" id="server-status" title="FastAPI Backend Health" data-i18n-title="status.checking">
+                    <span class="status-indicator"></span>
+                    <span class="status-text" data-i18n="status.checking">Checking API...</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="main-wrapper">
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-badge">
+                <i data-lucide="sparkles"></i> <span data-i18n="app.heroBadge">Hybrid CNN + Transformer Powered</span>
+            </div>
+            <h1 class="hero-title" data-i18n-html="app.heroTitle">Early Crop Disease Diagnosis with <span class="gradient-text">Precision AI</span>
+            </h1>
+            <p class="hero-subtitle" data-i18n="app.heroSubtitle">
+                Upload leaf imagery to instantly detect plant pathologies, analyze multi-class probability
+                distributions, and receive agronomic treatment guidelines.
+            </p>
+        </section>
+
+        <!-- Crop Selection Section -->
+        <section id="crops-section" class="crops-section">
+            <div class="section-header">
+                <div class="section-badge"><i data-lucide="grid"></i> <span data-i18n="cropsSection.badge">Crop Selection</span></div>
+                <h2 class="section-title" data-i18n="cropsSection.title">Select Target Crop</h2>
+                <p class="section-subtitle" data-i18n="cropsSection.subtitle">Choose the crop type to load specialized neural diagnostic weights.</p>
+            </div>
+
+            <div class="crops-grid">
+                <!-- Active Sugarcane Card -->
+                <div class="crop-card active" id="crop-sugarcane" data-crop="Sugarcane">
+                    <div class="crop-card-header">
+                        <div class="crop-icon-box sugarcane">
+                            <i data-lucide="wheat"></i>
+                        </div>
+                        <span class="status-badge live" data-i18n="cropsSection.activeModel">Active Model</span>
+                    </div>
+                    <h3 class="crop-name" data-i18n="cropsSection.sugarcane.name">Sugarcane</h3>
+                    <p class="crop-scientific" data-i18n="cropsSection.sugarcane.scientific">Saccharum officinarum</p>
+                    <div class="crop-details">
+                        <span class="detail-tag"><i data-lucide="layers"></i> <span data-i18n="cropsSection.sugarcane.classes">5 Classes</span></span>
+                        <span class="detail-tag"><i data-lucide="shield-check"></i> <span data-i18n="cropsSection.sugarcane.accuracy">98.68% Test Acc</span></span>
+                    </div>
+                    <div class="crop-selection-indicator">
+                        <i data-lucide="check-circle-2"></i> <span data-i18n="cropsSection.sugarcane.selected">Selected for Diagnosis</span>
+                    </div>
+                </div>
+
+                <!-- Active Cotton Card -->
+                <div class="crop-card" id="crop-cotton" data-crop="Cotton" style="cursor: pointer;">
+                    <div class="crop-card-header">
+                        <div class="crop-icon-box cotton">
+                            <i data-lucide="cloud"></i>
+                        </div>
+                        <span class="status-badge live" data-i18n="cropsSection.cotton.activeModel">Active Model</span>
+                    </div>
+                    <h3 class="crop-name" data-i18n="cropsSection.cotton.name">Cotton</h3>
+                    <p class="crop-scientific" data-i18n="cropsSection.cotton.scientific">Gossypium hirsutum</p>
+                    <div class="crop-details">
+                        <span class="detail-tag"><i data-lucide="layers"></i> <span data-i18n="cropsSection.cotton.classes">4 Classes</span></span>
+                        <span class="detail-tag"><i data-lucide="shield-check"></i> <span data-i18n="cropsSection.cotton.accuracy">Transfer Learning Model</span></span>
+                    </div>
+                    <div class="crop-selection-indicator">
+                        <i data-lucide="check-circle-2"></i> <span data-i18n="cropsSection.cotton.selected">Select for Diagnosis</span>
+                    </div>
+                </div>
+
+                <!-- Active Soybean Card -->
+                <div class="crop-card" id="crop-soybean" data-crop="Soybean" style="cursor: pointer;">
+                    <div class="crop-card-header">
+                        <div class="crop-icon-box soybean">
+                            <i data-lucide="sprout"></i>
+                        </div>
+                        <span class="status-badge live" data-i18n="cropsSection.soybean.activeModel">Active Model</span>
+                    </div>
+                    <h3 class="crop-name" data-i18n="cropsSection.soybean.name">Soybean</h3>
+                    <p class="crop-scientific" data-i18n="cropsSection.soybean.scientific">Glycine max</p>
+                    <div class="crop-details">
+                        <span class="detail-tag"><i data-lucide="layers"></i> <span data-i18n="cropsSection.soybean.classes">6 Classes</span></span>
+                        <span class="detail-tag"><i data-lucide="shield-check"></i> <span data-i18n="cropsSection.soybean.accuracy">Transfer Learning Model</span></span>
+                    </div>
+                    <div class="crop-selection-indicator">
+                        <i data-lucide="check-circle-2"></i> <span data-i18n="cropsSection.soybean.selected">Select for Diagnosis</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Main Diagnosis Interactive Workspace -->
+        <section id="diagnosis-section" class="diagnosis-workspace">
+            <div class="section-header">
+                <div class="section-badge"><i data-lucide="microscope"></i> <span data-i18n="workspace.badge">Diagnostic Center</span></div>
+                <h2 class="section-title" id="workspace-title" data-i18n="workspace.title">Sugarcane Leaf Health Analysis</h2>
+                <p class="section-subtitle" id="workspace-subtitle" data-i18n="workspace.subtitle">Provide a leaf photo to classify Healthy tissue or identify Mosaic, Red Rot,
+                    Rust, or Yellow Leaf disease.</p>
+            </div>
+
+            <div class="workspace-grid">
+
+                <!-- Left Column: Image Upload & Preview -->
+                <div class="workspace-card upload-column">
+                    <div class="card-header">
+                        <div class="header-title">
+                            <i data-lucide="upload-cloud"></i>
+                            <span data-i18n="workspace.inputTitle">Leaf Image Input</span>
+                        </div>
+                        <span class="badge-step" data-i18n="workspace.step1">Step 1 of 2</span>
+                    </div>
+
+                    <!-- Drop Zone Container -->
+                    <div class="drop-zone" id="drop-zone">
+                        <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,image/jpg"
+                            class="file-input-hidden">
+
+                        <div class="drop-zone-content" id="drop-zone-prompt">
+                            <div class="upload-icon-circle">
+                                <i data-lucide="image-plus"></i>
+                            </div>
+                            <h3 class="upload-heading" data-i18n="workspace.dropHeading">Drag & drop leaf photo here</h3>
+                            <p class="upload-sub"><span data-i18n="workspace.or">or</span> <button type="button" class="browse-btn" id="browse-btn" data-i18n="workspace.browse">Browse
+                                    Files</button></p>
+                            <span class="upload-formats" data-i18n="workspace.supportedFormats">Supported formats: JPG, JPEG, PNG, WebP (Max 15MB)</span>
+                        </div>
+
+                        <!-- Preview Sub-container (hidden initially) -->
+                        <div class="preview-container hidden" id="preview-container">
+                            <div class="image-frame">
+                                <img id="preview-img" src="" alt="Sugarcane leaf preview">
+                                <div class="scanning-bar hidden" id="scanning-bar"></div>
+                            </div>
+                            <div class="preview-meta">
+                                <div class="meta-info">
+                                    <span class="meta-filename" id="meta-filename">leaf_image.jpg</span>
+                                    <span class="meta-filesize" id="meta-filesize">2.4 MB</span>
+                                </div>
+                                <button type="button" class="btn-icon danger" id="remove-btn" title="Remove image" data-i18n-title="workspace.removeImage">
+                                    <i data-lucide="trash-2"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sample Images Bar (Quick Demo Testing) -->
+                    <div class="samples-bar">
+                        <span class="samples-label"><i data-lucide="zap"></i> <span data-i18n="workspace.quickTest">Quick Test with Real Samples:</span></span>
+                        <div class="sample-chips" id="sugarcane-sample-chips">
+                            <button type="button" class="sample-chip" data-sample="redrot"
+                                data-path="/static/samples/redrot_sample.jpeg">
+                                <span class="chip-color red"></span> <span data-i18n="sampleChips.redrot">Red Rot</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="mosaic"
+                                data-path="/static/samples/mosaic_sample.jpeg">
+                                <span class="chip-color amber"></span> <span data-i18n="sampleChips.mosaic">Mosaic</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="rust"
+                                data-path="/static/samples/rust_sample.jpeg">
+                                <span class="chip-color orange"></span> <span data-i18n="sampleChips.rust">Rust</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="yellow"
+                                data-path="/static/samples/yellow_sample.jpeg">
+                                <span class="chip-color yellow"></span> <span data-i18n="sampleChips.yellow">Yellow Leaf</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="healthy"
+                                data-path="/static/samples/healthy_sample.jpeg">
+                                <span class="chip-color green"></span> <span data-i18n="sampleChips.healthy">Healthy</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="document"
+                                data-path="/static/samples/test_document.jpg">
+                                <span class="chip-color purple"></span> <span data-i18n="sampleChips.document">Non-Leaf (Doc Test)</span>
+                            </button>
+                        </div>
+                        <div class="sample-chips hidden" id="cotton-sample-chips">
+                            <button type="button" class="sample-chip" data-sample="cotton_bacterial"
+                                data-path="/static/samples/cotton_bacterial_blight_sample.jpg">
+                                <span class="chip-color red"></span> <span data-i18n="sampleChips.cotton_bacterial">Bacterial Blight</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="cotton_healthy"
+                                data-path="/static/samples/cotton_healthy_sample.jpg">
+                                <span class="chip-color green"></span> <span data-i18n="sampleChips.cotton_healthy">Healthy Cotton</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="cotton_fusarium"
+                                data-path="/static/samples/cotton_fusarium_wilt_sample.jpg">
+                                <span class="chip-color amber"></span> <span data-i18n="sampleChips.cotton_fusarium">Fusarium Wilt</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="cotton_curl"
+                                data-path="/static/samples/cotton_curl_virus_sample.jpg">
+                                <span class="chip-color orange"></span> <span data-i18n="sampleChips.cotton_curl">Curl Virus</span>
+                            </button>
+                        </div>
+                        <div class="sample-chips hidden" id="soybean-sample-chips">
+                            <button type="button" class="sample-chip" data-sample="soybean_healthy"
+                                data-path="/static/samples/soybean_healthy_sample.jpg">
+                                <span class="chip-color green"></span> <span data-i18n="sampleChips.soybean_healthy">Healthy Soybean</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="soybean_rust"
+                                data-path="/static/samples/soybean_rust_sample.jpg">
+                                <span class="chip-color orange"></span> <span data-i18n="sampleChips.soybean_rust">Soybean Rust</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="soybean_mosaic"
+                                data-path="/static/samples/soybean_mosaic_sample.jpg">
+                                <span class="chip-color amber"></span> <span data-i18n="sampleChips.soybean_mosaic">Mosaic Virus</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="soybean_septoria"
+                                data-path="/static/samples/soybean_septoria_sample.jpg">
+                                <span class="chip-color redrot"></span> <span data-i18n="sampleChips.soybean_septoria">Septoria Spot</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="soybean_frogeye"
+                                data-path="/static/samples/soybean_frogeye_sample.jpg">
+                                <span class="chip-color yellow"></span> <span data-i18n="sampleChips.soybean_frogeye">Frogeye Spot</span>
+                            </button>
+                            <button type="button" class="sample-chip" data-sample="soybean_pest"
+                                data-path="/static/samples/soybean_pest_sample.jpg">
+                                <span class="chip-color purple"></span> <span data-i18n="sampleChips.soybean_pest">Pest Attack</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button type="button" class="btn btn-primary" id="detect-btn" disabled>
+                            <i data-lucide="sparkles"></i>
+                            <span data-i18n="workspace.detectBtn">Detect Disease</span>
+                        </button>
+                        <button type="button" class="btn btn-secondary" id="reset-btn">
+                            <i data-lucide="rotate-ccw"></i>
+                            <span data-i18n="workspace.resetBtn">Reset</span>
+                        </button>
+                    </div>
+
+                    <!-- Error Alert Banner (Hidden by default) -->
+                    <div class="error-banner hidden" id="error-banner">
+                        <i data-lucide="alert-triangle"></i>
+                        <div class="error-text" id="error-text" data-i18n="errors.generic">An error occurred during diagnosis.</div>
+                        <button type="button" class="error-close" id="error-close"><i data-lucide="x"></i></button>
+                    </div>
+                </div>
+
+                <!-- Right Column: Results & Probability Breakdown -->
+                <div class="workspace-card result-column">
+                    <div class="card-header">
+                        <div class="header-title">
+                            <i data-lucide="activity"></i>
+                            <span data-i18n="workspace.outputTitle">Diagnostic Output</span>
+                        </div>
+                        <span class="badge-step" data-i18n="workspace.step2">Step 2 of 2</span>
+                    </div>
+
+                    <!-- Initial Placeholder State (When no image is analyzed) -->
+                    <div class="result-placeholder" id="result-placeholder">
+                        <div class="placeholder-icon">
+                            <i data-lucide="scan"></i>
+                        </div>
+                        <h3 data-i18n="placeholder.title">Awaiting Leaf Imagery</h3>
+                        <p id="placeholder-desc" data-i18n-html="placeholder.desc">Upload a sugarcane leaf image on the left and click <strong>Detect Disease</strong> to run
+                            real-time inference via the Option A Hybrid Model.</p>
+                        <div class="model-spec-pill">
+                            <i data-lucide="cpu"></i> <span id="placeholder-spec" data-i18n="placeholder.spec">DenseNet121 + 2-Token Transformer | 1152-D Fusion</span>
+                        </div>
+                    </div>
+
+                    <!-- Loading State Spinner -->
+                    <div class="loading-container hidden" id="loading-container">
+                        <div class="dna-spinner">
+                            <div class="spinner-ring ring-1"></div>
+                            <div class="spinner-ring ring-2"></div>
+                            <div class="spinner-ring ring-3"></div>
+                            <i data-lucide="leaf" class="spinner-center-icon"></i>
+                        </div>
+                        <h3 class="loading-title" data-i18n="loading.title">Analyzing Leaf Biomarkers...</h3>
+                        <div class="loading-steps">
+                            <div class="loading-step active" id="step-1"><i data-lucide="check"></i> <span data-i18n="loading.step1">1024-D CNN Feature
+                                Extraction</span></div>
+                            <div class="loading-step" id="step-2"><i data-lucide="circle-dashed"></i> <span data-i18n="loading.step2">2-Token
+                                Transformer Self-Attention</span></div>
+                            <div class="loading-step" id="step-3"><i data-lucide="circle-dashed"></i> <span data-i18n="loading.step3">1152-D Fusion
+                                Classification</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Rejection Alert Card (Shown when validation filter rejects non-sugarcane / poor quality) -->
+                    <div class="rejection-card hidden" id="rejection-card">
+                        <div class="rejection-header">
+                            <div class="rejection-icon-circle">
+                                <i data-lucide="shield-alert"></i>
+                            </div>
+                            <div class="rejection-badge" id="rejection-badge" data-i18n="rejection.badge">Validation Filter: Non-Sugarcane Leaf</div>
+                            <h3 class="rejection-title" id="rejection-title" data-i18n="rejection.title">Image Rejected by Validation Filter</h3>
+                        </div>
+                        <div class="rejection-body">
+                            <p class="rejection-message" id="rejection-msg" data-i18n="rejection.notSugarcane">
+                                The uploaded image was not recognized as a Sugarcane leaf. Please upload a clear photo of a Sugarcane leaf.
+                            </p>
+                            <div class="rejection-guide-box">
+                                <div class="guide-item">
+                                    <i data-lucide="sparkles"></i>
+                                    <span id="rejection-action" data-i18n="rejection.action">Please upload a genuine sugarcane leaf photo or test with our sample images below.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Prediction Result Card (Populated after inference) -->
+                    <div class="prediction-card hidden" id="prediction-card">
+
+                        <!-- Low-Confidence Warning Banner (Shown if confidence < 70%) -->
+                        <div class="low-confidence-banner hidden" id="low-confidence-banner">
+                            <div class="banner-icon-box">
+                                <i data-lucide="alert-triangle"></i>
+                            </div>
+                            <div class="banner-text-box">
+                                <span class="banner-alert-msg" id="low-confidence-msg" data-i18n="result.lowConfidenceWarning">
+                                    Prediction confidence is below optimal threshold. Please upload a clearer, well-lit image of the leaf for higher accuracy.
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Top Diagnosis Banner -->
+                        <div class="diagnosis-banner" id="diagnosis-banner">
+                            <div class="diagnosis-header-info">
+                                <span class="crop-indicator"><i data-lucide="sprout"></i> <span id="crop-indicator-text" data-i18n="result.cropIndicator">Sugarcane Crop</span></span>
+                                <h3 class="disease-title" id="disease-title">Red Rot Disease</h3>
+                                <div class="diagnosis-actions-row">
+                                    <div class="disease-severity-badge" id="disease-badge">Fungal Infection</div>
+                                    <button type="button" class="btn-listen" id="listen-btn" title="Listen to diagnosis explanation" data-i18n-title="result.listenTitle" aria-label="Listen to diagnosis">
+                                        <i data-lucide="volume-2" id="listen-icon"></i>
+                                        <span id="listen-btn-text" data-i18n="result.listenBtn">Listen</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="confidence-gauge">
+                                <div class="confidence-circle" id="confidence-circle">
+                                    <span class="confidence-val" id="confidence-val">99.8%</span>
+                                    <span class="confidence-label" data-i18n="result.confidenceLabel">Confidence</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Class Probabilities Breakdown Section -->
+                        <div class="probabilities-section">
+                            <h4 class="section-subheading">
+                                <i data-lucide="bar-chart-3"></i> <span data-i18n="result.probHeading">Class Probability Distribution</span>
+                            </h4>
+
+                            <div class="prob-list" id="prob-list">
+                                <!-- Healthy Bar -->
+                                <div class="prob-item" data-class="Healthy">
+                                    <div class="prob-meta">
+                                        <span class="prob-name"><span class="color-dot healthy"></span> <span class="class-label" id="label-Healthy" data-i18n="diseaseNames.Healthy">Healthy Cane</span></span>
+                                        <span class="prob-val" id="val-Healthy">0.0%</span>
+                                    </div>
+                                    <div class="progress-track">
+                                        <div class="progress-fill healthy" id="fill-Healthy" style="width: 0%"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Mosaic Bar -->
+                                <div class="prob-item" data-class="Mosaic">
+                                    <div class="prob-meta">
+                                        <span class="prob-name"><span class="color-dot mosaic"></span> <span class="class-label" id="label-Mosaic" data-i18n="diseaseNames.Mosaic">Sugarcane Mosaic</span></span>
+                                        <span class="prob-val" id="val-Mosaic">0.0%</span>
+                                    </div>
+                                    <div class="progress-track">
+                                        <div class="progress-fill mosaic" id="fill-Mosaic" style="width: 0%"></div>
+                                    </div>
+                                </div>
+
+                                <!-- RedRot Bar -->
+                                <div class="prob-item" data-class="RedRot">
+                                    <div class="prob-meta">
+                                        <span class="prob-name"><span class="color-dot redrot"></span> <span class="class-label" id="label-RedRot" data-i18n="diseaseNames.RedRot">Red Rot Disease</span></span>
+                                        <span class="prob-val" id="val-RedRot">0.0%</span>
+                                    </div>
+                                    <div class="progress-track">
+                                        <div class="progress-fill redrot" id="fill-RedRot" style="width: 0%"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Rust Bar -->
+                                <div class="prob-item" data-class="Rust">
+                                    <div class="prob-meta">
+                                        <span class="prob-name"><span class="color-dot rust"></span> <span class="class-label" id="label-Rust" data-i18n="diseaseNames.Rust">Common Sugarcane Rust</span></span>
+                                        <span class="prob-val" id="val-Rust">0.0%</span>
+                                    </div>
+                                    <div class="progress-track">
+                                        <div class="progress-fill rust" id="fill-Rust" style="width: 0%"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Yellow Bar -->
+                                <div class="prob-item" data-class="Yellow">
+                                    <div class="prob-meta">
+                                        <span class="prob-name"><span class="color-dot yellow"></span> <span class="class-label" id="label-Yellow" data-i18n="diseaseNames.Yellow">Yellow Leaf Disease</span></span>
+                                        <span class="prob-val" id="val-Yellow">0.0%</span>
+                                    </div>
+                                    <div class="progress-track">
+                                        <div class="progress-fill yellow" id="fill-Yellow" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Agronomic Guidance Card (Dynamic based on diagnosis) -->
+                        <div class="advisory-card" id="advisory-card">
+                            <div class="advisory-header">
+                                <i data-lucide="clipboard-list"></i>
+                                <span data-i18n="result.advisoryHeading">Pathology Summary & Agronomic Guidance</span>
+                            </div>
+                            <div class="advisory-body" id="advisory-body">
+                                <div class="advisory-row">
+                                    <span class="row-label" data-i18n="result.labelPathogen">Pathogen:</span>
+                                    <span class="row-value" id="adv-pathogen">Colletotrichum falcatum</span>
+                                </div>
+                                <div class="advisory-row">
+                                    <span class="row-label" data-i18n="result.labelSymptoms">Symptoms:</span>
+                                    <span class="row-value" id="adv-symptoms">Discoloration on midrib, reddening of
+                                        internal tissue with white patches, drying of upper leaves.</span>
+                                </div>
+                                <div class="advisory-row">
+                                    <span class="row-label" data-i18n="result.labelAction">Recommended Action:</span>
+                                    <span class="row-value" id="adv-remedy">Treat setts with Carbendazim (0.1%) before
+                                        planting, ensure good drainage, rogue infected clumps, and practice crop
+                                        rotation.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Disease Knowledge Guide Section -->
+        <section id="knowledge-section" class="knowledge-section">
+            <div class="section-header">
+                <div class="section-badge"><i data-lucide="book-marked"></i> <span data-i18n="guide.badge">Crop Pathology Reference</span></div>
+                <h2 class="section-title" data-i18n="guide.title">Crop Pathology & Disease Reference Guide</h2>
+                <p class="section-subtitle" data-i18n="guide.subtitle">Verified botanical and agronomic guidelines for recognized crop classes across the PhytoMedic multi-crop diagnostic platform.</p>
+            </div>
+
+            <div class="knowledge-grid">
+                <!-- Card: Healthy -->
+                <div class="knowledge-card">
+                    <div class="kc-header healthy">
+                        <i data-lucide="shield-check"></i>
+                        <h3 data-i18n="guide.healthy.title">Healthy Cane</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.healthy.desc">Vibrant, deep-green foliage without lesions, mottling, or chlorosis.
+                            Demonstrates optimal photosynthesis and cellular turgor.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelMaintenance">Maintenance:</strong> <span data-i18n="guide.healthy.action">Maintain balanced N-P-K fertilization, regular drip
+                            irrigation, and routine weed control.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Mosaic -->
+                <div class="knowledge-card">
+                    <div class="kc-header mosaic">
+                        <i data-lucide="git-commit"></i>
+                        <h3 data-i18n="guide.mosaic.title">Mosaic Disease</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.mosaic.desc">Caused by <em>Sugarcane Mosaic Virus (SCMV)</em>. Features alternating light
+                            green/chlorotic patches contrasting with normal dark green leaf lamina.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelManagement">Management:</strong> <span data-i18n="guide.mosaic.action">Use certified disease-free seed cane, eliminate vector aphids
+                            (<em>Rhopalosiphum maidis</em>), and rogue infected stools.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Red Rot -->
+                <div class="knowledge-card">
+                    <div class="kc-header redrot">
+                        <i data-lucide="alert-octagon"></i>
+                        <h3 data-i18n="guide.redrot.title">Red Rot</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.redrot.desc">Severe fungal disease caused by <em>Colletotrichum falcatum</em>.
+                            Characterized by blood-red midrib lesions, internal stalk reddening, and leaf desiccation.
+                        </p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelManagement">Management:</strong> <span data-i18n="guide.redrot.action">Fungicidal sett treatment with Carbendazim, plant resistant
+                            varieties (e.g. Co 0238), improve field drainage.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Rust -->
+                <div class="knowledge-card">
+                    <div class="kc-header rust">
+                        <i data-lucide="flame"></i>
+                        <h3 data-i18n="guide.rust.title">Common Rust</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.rust.desc">Fungal infestation caused by <em>Puccinia melanocephala</em>. Displays
+                            elongated yellow-brown to orange pustules on upper and lower leaf surfaces.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelManagement">Management:</strong> <span data-i18n="guide.rust.action">Foliar spray of Mancozeb (0.2%) or Propiconazole at early
+                            onset; optimize plant spacing to reduce microclimate humidity.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Yellow Leaf -->
+                <div class="knowledge-card">
+                    <div class="kc-header yellow">
+                        <i data-lucide="sun"></i>
+                        <h3 data-i18n="guide.yellow.title">Yellow Leaf Disease</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.yellow.desc">Associated with <em>Sugarcane Yellow Leaf Virus (SCYLV)</em> and
+                            phytoplasmas. Shows intense yellowing of the leaf midrib spreading outwards to the blade.
+                        </p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelManagement">Management:</strong> <span data-i18n="guide.yellow.action">Vector aphid control with Imidacloprid, balanced micronutrient
+                            nutrition, and certified tissue-cultured planting materials.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cotton Cards -->
+                <!-- Card: Healthy Cotton -->
+                <div class="knowledge-card">
+                    <div class="kc-header healthy">
+                        <i data-lucide="shield-check"></i>
+                        <h3 data-i18n="guide.cottonHealthy.title">Healthy Cotton Foliage</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.cottonHealthy.desc">Vigorous, deep-green cotton canopy free from lesions, wilting, curling, or insect-transmitted chlorosis.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelMaintenance">Maintenance:</strong> <span data-i18n="guide.cottonHealthy.action">Maintain optimal N-P-K nutrient application, scheduled irrigation, and routine sucking pest scouting.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Cotton Bacterial Blight -->
+                <div class="knowledge-card">
+                    <div class="kc-header redrot">
+                        <i data-lucide="alert-triangle"></i>
+                        <h3 data-i18n="guide.cottonBacterial.title">Cotton Bacterial Blight</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.cottonBacterial.desc">Caused by Xanthomonas citri pv. malvacearum. Features angular water-soaked leaf spots, black arm stem lesions, and premature defoliation.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelManagement">Management:</strong> <span data-i18n="guide.cottonBacterial.action">Spray Copper Oxychloride (50 WP @ 2.5 g/L) + Streptocycline (100 mg/L); use acid-delinted certified seeds.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Cotton Fusarium Wilt -->
+                <div class="knowledge-card">
+                    <div class="kc-header yellow">
+                        <i data-lucide="alert-octagon"></i>
+                        <h3 data-i18n="guide.cottonFusarium.title">Cotton Fusarium Wilt</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.cottonFusarium.desc">Soil-borne vascular wilt caused by Fusarium oxysporum f. sp. vasinfectum. Causes marginal yellowing, sudden foliage wilting, and dark vascular ring discoloration inside stems.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelManagement">Management:</strong> <span data-i18n="guide.cottonFusarium.action">Soil drenching with Carbendazim (0.1%) or Trichoderma viride bio-fungicide; implement 3-year crop rotation.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Cotton Leaf Curl Virus -->
+                <div class="knowledge-card">
+                    <div class="kc-header mosaic">
+                        <i data-lucide="git-commit"></i>
+                        <h3 data-i18n="guide.cottonCurl.title">Cotton Leaf Curl Virus</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.cottonCurl.desc">Viral pathology transmitted by whiteflies (Bemisia tabaci). Symptoms include severe upward/downward leaf curling, thickened veins, enations, and stunted plant vigor.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelManagement">Management:</strong> <span data-i18n="guide.cottonCurl.action">Control whitefly vectors with Diafenthiuron or Acetamiprid, apply neem extract (NSKE 5%), and rogue out infected plants.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soybean Cards -->
+                <!-- Card: Healthy Soybean -->
+                <div class="knowledge-card">
+                    <div class="kc-header healthy">
+                        <i data-lucide="shield-check"></i>
+                        <h3 data-i18n="guide.soybeanHealthy.title">Healthy Soybean</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.soybeanHealthy.desc">Vigorous green foliage with active nodulation and high photosynthetic efficiency, completely free from lesions or defoliation.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelMaintenance">Maintenance:</strong> <span data-i18n="guide.soybeanHealthy.action">Maintain balanced N-P-K-S nutrition, timely irrigation at flowering/podding, and weekly crop scouting.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Soybean Rust -->
+                <div class="knowledge-card">
+                    <div class="kc-header rust">
+                        <i data-lucide="flame"></i>
+                        <h3 data-i18n="guide.soybeanRust.title">Soybean Rust</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.soybeanRust.desc">Severe fungal disease caused by Phakopsora pachyrhizi. Creates raised reddish-brown pustules on leaf undersides, triggering massive defoliation.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelManagement">Management:</strong> <span data-i18n="guide.soybeanRust.action">Foliar spray of Propiconazole 25% EC or Tebuconazole at first sign; cultivate rust-tolerant varieties.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Soybean Mosaic -->
+                <div class="knowledge-card">
+                    <div class="kc-header mosaic">
+                        <i data-lucide="git-commit"></i>
+                        <h3 data-i18n="guide.soybeanMosaic.title">Soybean Mosaic Virus</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.soybeanMosaic.desc">Seed-borne and aphid-vectored Potyvirus causing rugosity, downward leaf rolling, vein mottling, and seed hilum discoloration.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelManagement">Management:</strong> <span data-i18n="guide.soybeanMosaic.action">Plant certified virus-free seed, install yellow sticky traps, and control vector aphids with Imidacloprid.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Septoria Brown Spot -->
+                <div class="knowledge-card">
+                    <div class="kc-header redrot">
+                        <i data-lucide="alert-octagon"></i>
+                        <h3 data-i18n="guide.soybeanSeptoria.title">Septoria Brown Spot</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.soybeanSeptoria.desc">Warm-weather fungal pathology caused by Septoria glycines. Displays angular chocolate-brown spots moving upward from lower leaves.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelManagement">Management:</strong> <span data-i18n="guide.soybeanSeptoria.action">Foliar Mancozeb or Pyraclostrobin at R1-R3, 2-year crop rotation, and deep residue incorporation.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Frogeye Leaf Spot -->
+                <div class="knowledge-card">
+                    <div class="kc-header yellow">
+                        <i data-lucide="eye"></i>
+                        <h3 data-i18n="guide.soybeanFrogeye.title">Frogeye Leaf Spot</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.soybeanFrogeye.desc">Fungal disease caused by Cercospora sojina. Characterized by eye-like spots with gray centers and prominent reddish-purple borders.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelManagement">Management:</strong> <span data-i18n="guide.soybeanFrogeye.action">Spray strobilurin or triazole fungicides at pod development; practice seed treatment with Carboxin + Thiram.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Pest Attack -->
+                <div class="knowledge-card">
+                    <div class="kc-header redrot">
+                        <i data-lucide="bug"></i>
+                        <h3 data-i18n="guide.soybeanPest.title">Caterpillar & Semilooper Pest Attack</h3>
+                    </div>
+                    <div class="kc-body">
+                        <p class="kc-desc" data-i18n="guide.soybeanPest.desc">Chewing lepidopteran larvae (Chrysodeixis acuta, Spodoptera litura) that skeletonize leaves and bore into developing pods.</p>
+                        <div class="kc-meta">
+                            <strong data-i18n="guide.labelManagement">Management:</strong> <span data-i18n="guide.soybeanPest.action">Spray Chlorantraniliprole (0.3 ml/L) or Emamectin Benzoate (0.4 g/L); install pheromone traps and bird perches.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="brand-name">Phyto<span class="highlight">Medic</span></span>
+                <p data-i18n="footer.tagline">AI-Powered Precision Agronomic Pathology Detection</p>
+            </div>
+            <div class="footer-tech">
+                <span data-i18n="footer.model">Model: Option A Hybrid (DenseNet121 + 2-Token Transformer)</span>
+                <span data-i18n="footer.backend">Backend: FastAPI / PyTorch CPU Engine</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Application Localization & Core Scripts -->
+    <script src="/static/i18n.js"></script>
+    <script src="/static/app.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

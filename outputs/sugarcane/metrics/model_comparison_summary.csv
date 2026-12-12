@@ -1,0 +1,3 @@
+Model,Accuracy (%),Macro F1 (%),Macro Precision (%),Macro Recall (%),Weighted F1 (%)
+DenseNet121 Baseline,98.94%,98.92%,98.91%,98.94%,98.95%
+Option A Hybrid (CNN + Transformer),98.68%,98.67%,98.67%,98.67%,98.68%

@@ -1,0 +1,376 @@
+{
+    "app": {
+        "title": "PhytoMedic - AI Plant Health Intelligence",
+        "tagline": "AI Plant Health Intelligence",
+        "heroBadge": "Hybrid CNN + Transformer Powered",
+        "heroTitle": "Early Crop Disease Diagnosis with <span class=\"gradient-text\">Precision AI</span>",
+        "heroSubtitle": "Upload leaf imagery to instantly detect plant pathologies, analyze multi-class probability distributions, and receive agronomic treatment guidelines."
+    },
+    "nav": {
+        "diagnose": "Diagnose",
+        "crops": "Crops",
+        "guide": "Disease Guide"
+    },
+    "status": {
+        "checking": "Checking API...",
+        "ready": "API Ready (Option A Loaded)",
+        "disconnected": "API Disconnected",
+        "error": "Server returned error"
+    },
+    "cropsSection": {
+        "badge": "Crop Selection",
+        "title": "Select Target Crop",
+        "subtitle": "Choose the crop type to load specialized neural diagnostic weights.",
+        "activeModel": "Active Model",
+        "roadmap": "Roadmap",
+        "sugarcane": {
+            "name": "Sugarcane",
+            "scientific": "Saccharum officinarum",
+            "classes": "5 Classes",
+            "accuracy": "98.68% Test Acc",
+            "selected": "Selected for Diagnosis"
+        },
+        "cotton": {
+            "name": "Cotton",
+            "scientific": "Gossypium hirsutum",
+            "classes": "4 Classes",
+            "accuracy": "Transfer Learning Model",
+            "selected": "Selected for Diagnosis",
+            "diseases": "Bacterial Blight, Fusarium Wilt, Curl Virus",
+            "activeModel": "Active Model"
+        },
+        "soybean": {
+            "name": "Soybean",
+            "scientific": "Glycine max",
+            "classes": "6 Classes",
+            "accuracy": "Transfer Learning Model",
+            "selected": "Selected for Diagnosis",
+            "diseases": "Rust, Mosaic, Septoria, Frogeye, Pest Attack",
+            "activeModel": "Active Model"
+        }
+    },
+    "workspace": {
+        "badge": "Diagnostic Center",
+        "title": "Sugarcane Leaf Health Analysis",
+        "titleSugarcane": "Sugarcane Leaf Health Analysis",
+        "titleCotton": "Cotton Leaf Health Analysis",
+        "titleSoybean": "Soybean Leaf Health Analysis",
+        "subtitle": "Provide a leaf photo to classify Healthy tissue or identify Mosaic, Red Rot, Rust, or Yellow Leaf disease.",
+        "subtitleSugarcane": "Provide a sugarcane leaf photo to detect Healthy cane or identify Mosaic, Red Rot, Rust, or Yellow Leaf disease.",
+        "subtitleCotton": "Provide a cotton leaf photo to detect Healthy foliage or identify Bacterial Blight, Fusarium Wilt, or Curl Virus.",
+        "subtitleSoybean": "Provide a soybean leaf photo to detect Healthy crop or identify Rust, Mosaic Virus, Septoria Brown Spot, Frogeye Leaf Spot, or Pest Attack.",
+        "inputTitle": "Leaf Image Input",
+        "step1": "Step 1 of 2",
+        "step2": "Step 2 of 2",
+        "dropHeading": "Drag & drop leaf photo here",
+        "or": "or",
+        "browse": "Browse Files",
+        "supportedFormats": "Supported formats: JPG, JPEG, PNG, WebP (Max 15MB)",
+        "removeImage": "Remove image",
+        "quickTest": "Quick Test with Real Samples:",
+        "detectBtn": "Detect Disease",
+        "resetBtn": "Reset",
+        "outputTitle": "Diagnostic Output"
+    },
+    "placeholder": {
+        "title": "Awaiting Leaf Imagery",
+        "desc": "Upload a sugarcane leaf image on the left and click <strong>Detect Disease</strong> to run real-time inference via the Option A Hybrid Model.",
+        "descSugarcane": "Upload a sugarcane leaf image on the left and click <strong>Detect Disease</strong> to run real-time inference via the Option A Hybrid Model.",
+        "descCotton": "Upload a cotton leaf image on the left and click <strong>Detect Disease</strong> to run real-time inference via the DenseNet121 model.",
+        "descSoybean": "Upload a soybean leaf image on the left and click <strong>Detect Disease</strong> to run real-time inference via the DenseNet121 model.",
+        "spec": "DenseNet121 + 2-Token Transformer | 1152-D Fusion",
+        "specSugarcane": "DenseNet121 + 2-Token Transformer | 1152-D Fusion",
+        "specCotton": "DenseNet121 Deep Neural Network | 4 Disease Classes",
+        "specSoybean": "DenseNet121 Deep Neural Network | 6 Disease Classes"
+    },
+    "loading": {
+        "title": "Analyzing Leaf Biomarkers...",
+        "step1": "1024-D CNN Feature Extraction",
+        "step2": "2-Token Transformer Self-Attention",
+        "step3": "1152-D Fusion Classification"
+    },
+    "result": {
+        "cropIndicator": "Sugarcane Crop",
+        "cropIndicatorSugarcane": "Sugarcane Crop",
+        "cropIndicatorCotton": "Cotton Crop",
+        "cropIndicatorSoybean": "Soybean Crop",
+        "confidenceLabel": "Confidence",
+        "probHeading": "Class Probability Distribution",
+        "advisoryHeading": "Pathology Summary & Agronomic Guidance",
+        "labelPathogen": "Pathogen:",
+        "labelSymptoms": "Symptoms:",
+        "labelAction": "Recommended Action:",
+        "lowConfidenceWarning": "Prediction confidence is below optimal threshold. Please upload a clearer, well-lit image of the leaf for higher accuracy."
+    },
+    "diseaseNames": {
+        "Healthy": "Healthy Cane",
+        "Mosaic": "Sugarcane Mosaic",
+        "RedRot": "Red Rot Disease",
+        "Rust": "Common Sugarcane Rust",
+        "Yellow": "Yellow Leaf Disease",
+        "Healthy Soybean": "Healthy Soybean",
+        "Soybean_Healthy": "Healthy Soybean",
+        "Soybean_Rust": "Soybean Rust",
+        "Mosaic Virus": "Soybean Mosaic Virus",
+        "Septoria Brown Spot": "Septoria Brown Spot",
+        "Frogeye Leaf Spot": "Frogeye Leaf Spot",
+        "Caterpillar/Semilooper Pest Attack": "Caterpillar & Semilooper Pest Attack",
+        "Healthy Cotton": "Healthy Cotton",
+        "Cotton_Healthy": "Healthy Cotton",
+        "Bacterial Blight": "Cotton Bacterial Blight",
+        "Fusarium Wilt": "Fusarium Wilt",
+        "Curl Virus": "Cotton Leaf Curl Virus"
+    },
+    "sampleChips": {
+        "redrot": "Red Rot",
+        "mosaic": "Mosaic",
+        "rust": "Rust",
+        "yellow": "Yellow Leaf",
+        "healthy": "Healthy",
+        "document": "Non-Leaf (Doc Test)",
+        "cotton_bacterial": "Bacterial Blight",
+        "cotton_healthy": "Healthy Cotton",
+        "cotton_fusarium": "Fusarium Wilt",
+        "cotton_curl": "Curl Virus",
+        "soybean_healthy": "Healthy Soybean",
+        "soybean_rust": "Soybean Rust",
+        "soybean_mosaic": "Mosaic Virus",
+        "soybean_septoria": "Septoria Spot",
+        "soybean_frogeye": "Frogeye Spot",
+        "soybean_pest": "Pest Attack"
+    },
+    "advisory": {
+        "Healthy": {
+            "title": "Healthy Sugarcane",
+            "severity": "healthy",
+            "badgeText": "Optimal Foliage",
+            "pathogen": "None (Healthy Tissue)",
+            "symptoms": "Normal green leaf lamina, uniform cellular turgor, no chlorosis, mottling, or necrosis.",
+            "remedy": "Continue standard N-P-K fertilizer schedule, maintain optimal drip/furrow irrigation, and perform routine scout checks for early pest prevention."
+        },
+        "Mosaic": {
+            "title": "Sugarcane Mosaic",
+            "severity": "viral",
+            "badgeText": "Viral Infection",
+            "pathogen": "Sugarcane Mosaic Virus (SCMV)",
+            "symptoms": "Distinct patterns of alternating dark green and pale yellow/chlorotic streaks across the leaf blade, stunting in severe cases.",
+            "remedy": "Rogue and incinerate infected stools immediately. Control vector aphids (Rhopalosiphum maidis) using recommended bio-pesticides, and source certified virus-free seed cane for replanting."
+        },
+        "RedRot": {
+            "title": "Red Rot Disease",
+            "severity": "fungal",
+            "badgeText": "Severe Fungal Pathology",
+            "pathogen": "Colletotrichum falcatum Went",
+            "symptoms": "Dark red lesions along the leaf midrib with characteristic white centers, stalk internal reddening with sour odor, and progressive leaf withering.",
+            "remedy": "Treat seed cane setts with Carbendazim (0.1%) or hot water treatment (52°C for 30 mins) before sowing. Ensure effective soil drainage, practice 2-year crop rotation, and avoid ratooning infected fields."
+        },
+        "Rust": {
+            "title": "Common Sugarcane Rust",
+            "severity": "fungal",
+            "badgeText": "Fungal Pustules",
+            "pathogen": "Puccinia melanocephala",
+            "symptoms": "Small, elongated yellowish spots that enlarge into reddish-brown to orange pustules rupturing the leaf epidermis.",
+            "remedy": "Apply foliar sprays of Mancozeb (0.2%) or Propiconazole (0.1%) at initial sign of pustules. Maintain proper plant spacing to enhance airflow and lower canopy humidity."
+        },
+        "Yellow": {
+            "title": "Yellow Leaf Disease",
+            "severity": "viral",
+            "badgeText": "Phloem Disorder",
+            "pathogen": "Sugarcane Yellow Leaf Virus (SCYLV)",
+            "symptoms": "Intense golden-yellow midrib discoloration spreading outward into the leaf blade, premature senescence, and reduced stalk diameter.",
+            "remedy": "Manage aphid vectors (Melanaphis sacchari) with systemic insecticides. Provide balanced micronutrient feeding and replace degenerated ratoon crops with certified micropropagated (tissue-cultured) setts."
+        },
+        "Bacterial Blight": {
+            "title": "Cotton Bacterial Blight (Angular Leaf Spot)",
+            "severity": "bacterial",
+            "badgeText": "Xanthomonas Infection",
+            "pathogen": "Xanthomonas citri pv. malvacearum",
+            "symptoms": "Water-soaked angular leaf lesions bounded by veinlets, dark vein blight, systemic black arm stem lesions, and premature leaf shedding.",
+            "remedy": "Foliar spray of Copper Oxychloride 50 WP (2.5 g/L) combined with Streptocycline (100 mg/L). Use certified acid-delinted seeds treated with Carboxin. Avoid overhead sprinkler irrigation."
+        },
+        "Healthy Cotton": {
+            "title": "Healthy Cotton Foliage",
+            "severity": "healthy",
+            "badgeText": "Optimal Health",
+            "pathogen": "None (Vigorous Plant)",
+            "symptoms": "Leaves are vibrant deep green, well-expanded, devoid of lesions, curling, necrosis, or chlorotic mottling. Demonstrates robust photosynthetic capacity.",
+            "remedy": "Continue balanced N-P-K nutrient application, scheduled irrigation, and routine scouting for sucking pests (aphids, jassids, thrips)."
+        },
+        "Fusarium Wilt": {
+            "title": "Fusarium Wilt of Cotton",
+            "severity": "fungal",
+            "badgeText": "Vascular Pathogen",
+            "pathogen": "Fusarium oxysporum f. sp. vasinfectum",
+            "symptoms": "Initial vein clearing followed by progressive marginal chlorosis and necrosis. Leaves droop and wilt rapidly. Characteristic dark brown vascular ring discoloration visible inside the stem.",
+            "remedy": "Soil drench around root zones with Carbendazim 50 WP (1 g/L) or incorporate bio-agent Trichoderma viride (2.5 kg/ha) in farmyard manure. Practice 3-year crop rotation with non-host crops (sorghum, pearl millet)."
+        },
+        "Curl Virus": {
+            "title": "Cotton Leaf Curl Viral Disease (CLCuD)",
+            "severity": "viral",
+            "badgeText": "Whitefly Transmitted",
+            "pathogen": "Cotton Leaf Curl Virus (CLCuV, Geminiviridae)",
+            "symptoms": "Upward or downward cup-shaped leaf curling, thickening and greening of minor veins, development of cup-shaped foliar outgrowths (enation) on underside of leaves, and severe stunting.",
+            "remedy": "Control whitefly vectors (Bemisia tabaci) using systemic insecticides like Diafenthiuron 50 WP (1.25 g/L) or Acetamiprid 20 SP (0.2 g/L). Apply neem seed kernel extract (NSKE 5%). Rogue out and incinerate infected plants."
+        },
+        "Soybean_Healthy": {
+            "title": "Healthy Soybean Foliage",
+            "severity": "healthy",
+            "badgeText": "Optimal Foliage",
+            "pathogen": "None (Healthy Tissue)",
+            "symptoms": "Trifoliolate leaves are vibrant deep green, well-expanded, pliable, and free from chlorosis, necrotic spotting, mosaic mottling, pustules, or chewing damage.",
+            "remedy": "Maintain recommended N-P-K-S balanced fertilization (20:60:40:20 kg/ha). Schedule timely irrigation during flowering and pod development stages."
+        },
+        "Soybean_Rust": {
+            "title": "Soybean Rust",
+            "severity": "fungal",
+            "badgeText": "Fungal Pustules",
+            "pathogen": "Phakopsora pachyrhizi",
+            "symptoms": "Tiny polygonal reddish-brown lesions with raised volcano-shaped pustules on lower leaf surfaces, leading to rapid yellowing and premature defoliation.",
+            "remedy": "Foliar spray at first appearance: Propiconazole 25% EC (1 ml/L) or Tebuconazole 25.9% EC (1.25 ml/L) or Azoxystrobin + Difenoconazole (1 ml/L)."
+        },
+        "Mosaic Virus": {
+            "title": "Soybean Mosaic Virus (SMV)",
+            "severity": "viral",
+            "badgeText": "Potyvirus Pathology",
+            "pathogen": "Soybean Mosaic Virus (SMV)",
+            "symptoms": "Puckered, crinkled leaves with downward cupping along margins; alternating dark green and light green mosaic mottling along leaf veins.",
+            "remedy": "Rogue and incinerate infected plants early. Control vector aphids using Thiamethoxam 25% WG (0.25 g/L) or Imidacloprid 17.8% SL (0.3 ml/L)."
+        },
+        "Septoria Brown Spot": {
+            "title": "Septoria Brown Spot",
+            "severity": "fungal",
+            "badgeText": "Fungal Lesions",
+            "pathogen": "Septoria glycines",
+            "symptoms": "Irregular dark brown angular spots with chlorotic yellow halos on lower canopy leaves, coalescing and moving upward through the canopy.",
+            "remedy": "Apply Pyraclostrobin (0.5 ml/L) or Mancozeb 75% WP (2.5 g/L) or Carbendazim 50% WP (1 g/L) at R1-R3 stages if disease reaches mid-canopy."
+        },
+        "Frogeye Leaf Spot": {
+            "title": "Frogeye Leaf Spot",
+            "severity": "fungal",
+            "badgeText": "Foliar Ascomycete",
+            "pathogen": "Cercospora sojina",
+            "symptoms": "Circular to angular spots with light gray/tan centers and distinct dark reddish-brown to purple margins on upper leaf surfaces.",
+            "remedy": "Foliar spray of Tebuconazole 25.9% EC (1.25 ml/L) or Pyraclostrobin 20% WG (1 g/L) or Carbendazim + Mancozeb (2 g/L) from R1 to R3 stage."
+        },
+        "Caterpillar/Semilooper Pest Attack": {
+            "title": "Caterpillar & Semilooper Pest Attack",
+            "severity": "bacterial",
+            "badgeText": "Lepidopteran Pest Infestation",
+            "pathogen": "Chrysodeixis acuta / Spodoptera litura",
+            "symptoms": "Defoliation, skeletonized lace-like leaves with only veins remaining, chewed flowers, pods with bore holes, and fecal droppings.",
+            "remedy": "Spray Chlorantraniliprole 18.5% SC (0.3 ml/L) or Flubendiamide 39.35% SC (0.3 ml/L) or Emamectin Benzoate 5% SG (0.4 g/L). Bio-control: Bt @ 1.5 kg/ha."
+        }
+    },
+    "guide": {
+        "badge": "Crop Pathology Reference",
+        "title": "Crop Pathology & Disease Reference Guide",
+        "subtitle": "Verified botanical and agronomic guidelines for recognized crop classes across the PhytoMedic multi-crop diagnostic platform.",
+        "labelMaintenance": "Maintenance:",
+        "labelManagement": "Management:",
+        "healthy": {
+            "title": "Healthy Cane",
+            "desc": "Vibrant, deep-green foliage without lesions, mottling, or chlorosis. Demonstrates optimal photosynthesis and cellular turgor.",
+            "action": "Maintain balanced N-P-K fertilization, regular drip irrigation, and routine weed control."
+        },
+        "mosaic": {
+            "title": "Mosaic Disease",
+            "desc": "Caused by Sugarcane Mosaic Virus (SCMV). Features alternating light green/chlorotic patches contrasting with normal dark green leaf lamina.",
+            "action": "Use certified disease-free seed cane, eliminate vector aphids (Rhopalosiphum maidis), and rogue infected stools."
+        },
+        "redrot": {
+            "title": "Red Rot",
+            "desc": "Severe fungal disease caused by Colletotrichum falcatum. Characterized by blood-red midrib lesions, internal stalk reddening, and leaf desiccation.",
+            "action": "Fungicidal sett treatment with Carbendazim, plant resistant varieties (e.g. Co 0238), improve field drainage."
+        },
+        "rust": {
+            "title": "Common Rust",
+            "desc": "Fungal infestation caused by Puccinia melanocephala. Displays elongated yellow-brown to orange pustules on upper and lower leaf surfaces.",
+            "action": "Foliar spray of Mancozeb (0.2%) or Propiconazole at early onset; optimize plant spacing to reduce microclimate humidity."
+        },
+        "yellow": {
+            "title": "Yellow Leaf Disease",
+            "desc": "Associated with Sugarcane Yellow Leaf Virus (SCYLV) and phytoplasmas. Shows intense yellowing of the leaf midrib spreading outwards to the blade.",
+            "action": "Vector aphid control with Imidacloprid, balanced micronutrient nutrition, and certified tissue-cultured planting materials."
+        },
+        "cottonBacterial": {
+            "title": "Cotton Bacterial Blight",
+            "desc": "Caused by Xanthomonas citri pv. malvacearum. Features angular water-soaked leaf spots, black arm stem lesions, and premature defoliation.",
+            "action": "Spray Copper Oxychloride (50 WP @ 2.5 g/L) + Streptocycline (100 mg/L); use acid-delinted certified seeds."
+        },
+        "cottonHealthy": {
+            "title": "Healthy Cotton Foliage",
+            "desc": "Vigorous, deep-green cotton canopy free from lesions, wilting, curling, or insect-transmitted chlorosis.",
+            "action": "Maintain optimal N-P-K nutrient application, scheduled irrigation, and routine sucking pest scouting."
+        },
+        "cottonFusarium": {
+            "title": "Cotton Fusarium Wilt",
+            "desc": "Soil-borne vascular wilt caused by Fusarium oxysporum f. sp. vasinfectum. Causes marginal yellowing, sudden foliage wilting, and dark vascular ring discoloration inside stems.",
+            "action": "Soil drenching with Carbendazim (0.1%) or Trichoderma viride bio-fungicide; implement 3-year crop rotation."
+        },
+        "cottonCurl": {
+            "title": "Cotton Leaf Curl Virus",
+            "desc": "Viral pathology transmitted by whiteflies (Bemisia tabaci). Symptoms include severe upward/downward leaf curling, thickened veins, enations, and stunted plant vigor.",
+            "action": "Control whitefly vectors with Diafenthiuron or Acetamiprid, apply neem extract (NSKE 5%), and rogue out infected plants."
+        },
+        "soybeanHealthy": {
+            "title": "Healthy Soybean",
+            "desc": "Vigorous green foliage with active nodulation and high photosynthetic efficiency, completely free from lesions or defoliation.",
+            "action": "Maintain balanced N-P-K-S nutrition, timely irrigation at flowering/podding, and weekly crop scouting."
+        },
+        "soybeanRust": {
+            "title": "Soybean Rust",
+            "desc": "Severe fungal disease caused by Phakopsora pachyrhizi. Creates raised reddish-brown pustules on leaf undersides, triggering massive defoliation.",
+            "action": "Foliar spray of Propiconazole 25% EC or Tebuconazole at first sign; cultivate rust-tolerant varieties."
+        },
+        "soybeanMosaic": {
+            "title": "Soybean Mosaic Virus",
+            "desc": "Seed-borne and aphid-vectored Potyvirus causing rugosity, downward leaf rolling, vein mottling, and seed hilum discoloration.",
+            "action": "Plant certified virus-free seed, install yellow sticky traps, and control vector aphids with Imidacloprid."
+        },
+        "soybeanSeptoria": {
+            "title": "Septoria Brown Spot",
+            "desc": "Warm-weather fungal pathology caused by Septoria glycines. Displays angular chocolate-brown spots moving upward from lower leaves.",
+            "action": "Foliar Mancozeb or Pyraclostrobin at R1-R3, 2-year crop rotation, and deep residue incorporation."
+        },
+        "soybeanFrogeye": {
+            "title": "Frogeye Leaf Spot",
+            "desc": "Fungal disease caused by Cercospora sojina. Characterized by eye-like spots with gray centers and prominent reddish-purple borders.",
+            "action": "Spray strobilurin or triazole fungicides at pod development; practice seed treatment with Carboxin + Thiram."
+        },
+        "soybeanPest": {
+            "title": "Caterpillar & Semilooper Pest Attack",
+            "desc": "Chewing lepidopteran larvae (Chrysodeixis acuta, Spodoptera litura) that skeletonize leaves and bore into developing pods.",
+            "action": "Spray Chlorantraniliprole (0.3 ml/L) or Emamectin Benzoate (0.4 g/L); install pheromone traps and bird perches."
+        }
+    },
+    "rejection": {
+        "badge": "Validation Filter: Non-Sugarcane Leaf",
+        "badgeSugarcane": "Validation Filter: Non-Sugarcane Leaf",
+        "badgeCotton": "Validation Filter: Non-Cotton Leaf",
+        "badgeSoybean": "Validation Filter: Non-Soybean Leaf",
+        "title": "Image Rejected by Validation Filter",
+        "notSugarcane": "The uploaded image was not recognized as a Sugarcane leaf. Please upload a clear photo of a Sugarcane leaf.",
+        "notCotton": "The uploaded image was not recognized as a Cotton leaf. Please upload a clear photo of a Cotton leaf.",
+        "notSoybean": "The uploaded image was not recognized as a Soybean leaf. Please upload a clear photo of a Soybean leaf.",
+        "poorQuality": "The uploaded image is too blurry or low quality. Please capture a well-focused photo.",
+        "lowResolution": "Image resolution is too low. Please upload a higher resolution photo.",
+        "underexposed": "Image is too dark / underexposed. Please capture a well-lit photo.",
+        "overexposed": "Image is washed out / overexposed. Please capture a balanced photo.",
+        "action": "Please upload a genuine sugarcane leaf photo or test with our sample images below.",
+        "actionSugarcane": "Please upload a genuine sugarcane leaf photo or test with our sample images below.",
+        "actionCotton": "Please upload a genuine cotton leaf photo or test with our sample images below.",
+        "actionSoybean": "Please upload a genuine soybean leaf photo or test with our sample images below."
+    },
+    "errors": {
+        "generic": "An error occurred during diagnosis.",
+        "invalidFileType": "Invalid file type. Please upload a standard leaf photo (JPG, PNG, WebP).",
+        "sampleLoadFailed": "Unable to load sample image: ",
+        "diagnosisFailed": "Diagnosis failed: ",
+        "emptyFile": "Uploaded file is empty (0 bytes)."
+    },
+    "footer": {
+        "tagline": "AI-Powered Precision Agronomic Pathology Detection",
+        "model": "Model: Option A Hybrid (DenseNet121 + 2-Token Transformer)",
+        "backend": "Backend: FastAPI / PyTorch CPU Engine"
+    }
+}

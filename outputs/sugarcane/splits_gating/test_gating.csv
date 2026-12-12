@@ -1,0 +1,758 @@
+filepath,label,class_name
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0528.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (262).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0298.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0357.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0435.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0430.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0389.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (59).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0600.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (66).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0786.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (488).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0519.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0139.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0154.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0407.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0290.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (156).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (244).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0190.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0268.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (167).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0556.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (6).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0145.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (170).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (248).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (340).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0434.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0406.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (460).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (117).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (130).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0933.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0202.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (266).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (31).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (268).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0956.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0007.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (135).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (246).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0540.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0616.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (401).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (233).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (442).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (124).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0595.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0466.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0566.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (386).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (187).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0084.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (408).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0312.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0709.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (336).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (417).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (496).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0046.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (126).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (177).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0492.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0225.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0230.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (47).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (351).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (162).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (330).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (222).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0583.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (21).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (5).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (473).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0749.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (341).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0241.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0719.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (87).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (29).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0172.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (325).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0446.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0659.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0640.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (154).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (495).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0222.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (416).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0373.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (307).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (320).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0228.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0608.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0002.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0391.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0292.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0171.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0068.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0219.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0057.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0103.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (345).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (456).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0545.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (369).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0550.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (103).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0827.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0698.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (115).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (322).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0180.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0074.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0292.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0392.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0788.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (95).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (282).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0042.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (65).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0331.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0400.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (302).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (392).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (463).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (101).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (373).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (318).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (270).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (322).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0668.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0376.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (148).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0038.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (15).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (98).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (377).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (332).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (179).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0784.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0578.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0437.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (445).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (394).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0735.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (334).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (310).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (17).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (401).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0272.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0565.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (27).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0623.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0534.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (274).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (333).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0540.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (516).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (225).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (369).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (185).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (60).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0326.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0262.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (208).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (274).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (421).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (170).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (363).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0955.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0796.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (459).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0799.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (184).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (363).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0731.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (320).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (509).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0307.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0957.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (212).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0200.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (97).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0465.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (161).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (52).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0119.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0000.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0268.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (465).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (64).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (243).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0417.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0009.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0697.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0284.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0453.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0209.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0114.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (171).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (426).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (272).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0001.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0165.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0266.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0896.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (96).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (471).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0816.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0444.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0502.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0809.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0033.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0412.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0534.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (443).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0423.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0520.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (164).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0858.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0432.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0037.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0996.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0688.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0456.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0242.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0361.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (346).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (166).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (5).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0490.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (335).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0483.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0641.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (227).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0569.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (198).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (222).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (67).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0284.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (102).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0656.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (409).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (205).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (261).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0980.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0020.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (288).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (96).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0148.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0004.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0079.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0146.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0779.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0563.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (364).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0835.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (507).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (57).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0760.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (368).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0073.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0562.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (457).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (37).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0676.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (223).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0762.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (239).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0166.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0263.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0206.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0696.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0229.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (476).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (258).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0318.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0763.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0574.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (285).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (77).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (195).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (427).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0868.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (3).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (163).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (367).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0437.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0399.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0152.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0773.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0655.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0610.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (352).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0193.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (11).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0678.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0635.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0683.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (416).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (55).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0427.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (287).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0036.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (319).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (402).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0795.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (112).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (442).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0975.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0043.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (25).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (206).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0851.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (488).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0713.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (374).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0216.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0559.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0108.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0526.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (443).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0217.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (478).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0697.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0335.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (398).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (439).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (89).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (326).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (275).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (494).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (472).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (50).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (197).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0515.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0089.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0954.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (203).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0353.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0189.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (250).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (305).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0466.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0107.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (204).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0508.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (118).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (69).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0356.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (108).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (480).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (230).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (34).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (147).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (321).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (202).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0470.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0159.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (367).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (494).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (161).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0096.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0585.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (480).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0251.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0563.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (224).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0315.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0501.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0477.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0051.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (102).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0559.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (330).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (276).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (169).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0690.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (40).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (152).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (360).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0122.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0525.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (20).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0201.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0656.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0716.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0197.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0202.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0253.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0895.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (258).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0470.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0983.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0041.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0703.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (61).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (95).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (365).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0625.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0204.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0154.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (177).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (385).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (21).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (194).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (35).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0145.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (62).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (52).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (52).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0255.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (128).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (230).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (250).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0794.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (132).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0340.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0397.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0083.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0033.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0000.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0595.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0448.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (119).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0574.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0555.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0352.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0774.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0512.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (33).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0249.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0623.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0460.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0038.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0267.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0630.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0855.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0677.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (4).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0560.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (204).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0222.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0186.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (454).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (59).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0899.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0558.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (107).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (246).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (212).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0577.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0877.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0474.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0609.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0675.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (286).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0589.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0216.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0243.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0248.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0747.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0102.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0539.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0052.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0141.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (380).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (73).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0546.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (101).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0298.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (176).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (435).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (78).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0029.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (41).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0160.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0293.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0161.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (364).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0526.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0702.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0514.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (74).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (295).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0750.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0423.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0198.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (396).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (272).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0116.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (280).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (251).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (65).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0627.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (12).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (504).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (453).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0770.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0740.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (457).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0185.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (255).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (477).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (243).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (199).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0488.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0972.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (231).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0094.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0452.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (385).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0093.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0861.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0737.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0971.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (239).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (50).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0520.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (393).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0100.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0069.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0133.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0090.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (3).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (56).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (264).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0392.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0417.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0787.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0144.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0562.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0235.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0137.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (97).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0496.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0539.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0808.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (305).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (451).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (391).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (219).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (356).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0536.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (19).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (189).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0183.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0215.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (412).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0382.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0061.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (51).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (19).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (397).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (397).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (152).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (283).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (29).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (83).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (279).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0403.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (52).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0278.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (467).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (25).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (226).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (356).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (173).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0057.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0847.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0310.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (500).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0876.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0591.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0852.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (141).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (410).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (72).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0881.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (226).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (424).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0091.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0609.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0323.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0880.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (171).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (144).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0064.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (456).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (79).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (460).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0876.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (338).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (366).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (126).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (452).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (386).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0884.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (122).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (82).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (257).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (328).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (420).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0560.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (78).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (442).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0571.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0324.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0708.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0487.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (486).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (237).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (323).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0466.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (110).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (460).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (146).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0850.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (191).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (475).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (291).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (105).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (223).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0431.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (171).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (85).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (407).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (299).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (319).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0013.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0473.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (400).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0437.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (288).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0653.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (383).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0404.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (116).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (62).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (84).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0374.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (497).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (90).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0828.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0016.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (337).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0507.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0589.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0434.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0316.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0660.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0813.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (124).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (268).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0176.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (74).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (152).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (326).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0648.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (474).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (485).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0098.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (382).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (55).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0245.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (167).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0685.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0830.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (315).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (125).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (154).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (46).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (405).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (481).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0019.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (253).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0732.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (489).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0449.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (174).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0836.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (88).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (444).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (63).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0084.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (371).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0577.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (130).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (225).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (253).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0257.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0016.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0769.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0606.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0655.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0475.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0019.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (123).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0625.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0797.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (274).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0908.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (56).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (151).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (490).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (323).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0823.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (385).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0256.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0739.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0338.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (405).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (130).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0345.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0304.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (501).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (45).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (54).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0117.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (116).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0473.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0027.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (231).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0267.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0484.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0967.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0622.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0920.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (105).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (391).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0671.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0159.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (67).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0844.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (281).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (436).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (399).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0363.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (369).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\other_leaf_sample_0530.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0133.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (379).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\doc_sample_0369.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (1).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (512).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Healthy\healthy (134).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (110).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (368).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (158).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Rust\rust (226).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (257).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\dataset_gating\non_sugarcane\object_sample_0663.jpg,0,non_sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Mosaic\mosaic (146).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\RedRot\redrot (146).jpeg,1,sugarcane
+C:\Users\HP\OneDrive\Desktop\review2_phyto\sugarcane_model\Sugarcane Leaf Disease Dataset\Sugarcane Leaf Disease Dataset\Yellow\yellow (473).jpeg,1,sugarcane

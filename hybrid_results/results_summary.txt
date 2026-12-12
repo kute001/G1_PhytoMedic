@@ -1,0 +1,106 @@
+========================================================================================
+PhytoMedic: Hybrid CNN-Vision Transformer Plant Disease Detection System
+IEEE Research Paper Figures & Empirical Results Summary
+========================================================================================
+Generated on: 2026-10-15
+Target Architecture: Proposed Option A Hybrid Model (DenseNet121 + Lightweight Transformer Encoder)
+Scope: Consolidated figures strictly for the proposed Hybrid model (no separate per-crop figures).
+
+1. MODEL ARCHITECTURE SPECIFICATIONS (OPTION A HYBRID)
+----------------------------------------------------------------------------------------
+- CNN Backbone               : DenseNet121 (pretrained on ImageNet)
+- CNN Feature Extractor      : Global Average Pooling (GAP) producing 1024-d feature vector (f_cnn)
+- CNN Token Projection       : Linear(1024 -> 64) + LayerNorm(64) -> t_cnn in R^(B x 1 x 64)
+- Learnable Class Token      : Parameter t_cls in R^(1 x 1 x 64) expanded across batch -> [B, 1, 64]
+- Sequence Assembly          : Concat([t_cls, t_cnn], dim=1) -> Sequence of exactly 2 tokens [B, 2, 64]
+- Positional Embeddings      : Learnable pos_embedding in R^(1 x 2 x 64) + Dropout(p=0.1)
+- Transformer Encoder        : 2 Layers, 2 Multi-Head Attention Heads, d_model=64, dim_feedforward=128
+- Activation Function        : GELU
+- Class Token Extraction     : Token index 0 (h_cls) in R^(B x 64)
+- Class Token Projection     : LayerNorm(64) + Linear(64 -> 128) + GELU -> h_trans in R^(B x 128)
+- Feature Fusion             : Concat([f_cnn, h_trans], dim=1) -> f_fused in R^(B x 1152)
+- Classification Head        : Dropout(p=0.2) + Linear(1152 -> num_classes)
+- Total Fused Representation : Exactly 1152 dimensions (1024 CNN + 128 Transformer)
+
+2. DATASET SPECIFICATIONS & PARTITIONING (SUGARCANE)
+----------------------------------------------------------------------------------------
+- Source Dataset             : Sugarcane Leaf Disease Dataset (Verified & Cleaned)
+- Total Validated Images     : 2,521
+- Splitting Protocol         : Stratified 70% Train, 15% Validation, 15% Test (Random Seed 42)
+- Partition Sizes:
+  * Training Split           : 1,764 images (70.0%)
+  * Validation Split         : 378 images (15.0%)
+  * Test Split (Held-Out)    : 379 images (15.0%)
+
+- Class Breakdown (Total / Train / Val / Test):
+  1. Healthy                 : 522 Total (365 Train, 78 Val, 79 Test)
+  2. Mosaic Virus            : 462 Total (323 Train, 70 Val, 69 Test)
+  3. Red Rot                 : 518 Total (363 Train, 77 Val, 78 Test)
+  4. Rust                    : 514 Total (360 Train, 77 Val, 77 Test)
+  5. Yellow Leaf Disease     : 505 Total (353 Train, 76 Val, 76 Test)
+
+3. EMPIRICAL HYBRID MODEL TEST PERFORMANCE (SUGARCANE TEST SET)
+----------------------------------------------------------------------------------------
+- Evaluated Checkpoint       : models/sugarcane/option_a_hybrid_model_best.pth
+- Primary Metrics JSON       : outputs/metrics/option_a_hybrid_model_test_metrics.json
+- Per-Class Metrics CSV      : outputs/metrics/option_a_hybrid_model_per_class_metrics.csv
+- Test Set Sample Count      : 379 held-out images
+- Correct Classifications    : 374 / 379
+- Overall Test Accuracy      : 98.68% (0.986807)
+- Macro Precision            : 98.67% (0.986677)
+- Macro Recall               : 98.67% (0.986677)
+- Macro F1-Score             : 98.67% (0.986677)
+- Weighted F1-Score          : 98.68% (0.986807)
+
+- Per-Class Performance Breakdown:
+  * Healthy                  : Precision: 100.00% | Recall: 100.00% | F1-Score: 100.00% | Support: 79 (79/79)
+  * Mosaic Virus             : Precision:  98.55% | Recall:  98.55% | F1-Score:  98.55% | Support: 69 (68/69)
+  * Red Rot                  : Precision:  98.72% | Recall:  98.72% | F1-Score:  98.72% | Support: 78 (77/78)
+  * Rust                     : Precision:  98.70% | Recall:  98.70% | F1-Score:  98.70% | Support: 77 (76/77)
+  * Yellow Leaf Disease      : Precision:  97.37% | Recall:  97.37% | F1-Score:  97.37% | Support: 76 (74/76)
+
+- Empirical Confusion Matrix (Predicted: Healthy, Mosaic, RedRot, Rust, Yellow):
+  [True Healthy] : [79,  0,  0,  0,  0]  (100.0%)
+  [True Mosaic ] : [ 0, 68,  0,  0,  1]  ( 98.6%, 1 misclassified as Yellow)
+  [True RedRot ] : [ 0,  1, 77,  0,  0]  ( 98.7%, 1 misclassified as Mosaic)
+  [True Rust   ] : [ 0,  0,  0, 76,  1]  ( 98.7%, 1 misclassified as Yellow)
+  [True Yellow ] : [ 0,  0,  1,  1, 74]  ( 97.4%, 1 misclassified as RedRot, 1 as Rust)
+
+4. TRAINING DYNAMICS (RECOVERED RECORDED HISTORY)
+----------------------------------------------------------------------------------------
+- Source Artifact            : outputs/figures/training_curves_hybrid.png
+- Training Duration          : 10 Epochs (Early stopping triggered at best validation checkpoint)
+- Best Validation Checkpoint : Epoch 10 (Best Val F1: 98.39%, Min Val Loss: 0.0485 at Epoch 5)
+- Trajectory per Epoch:
+  * Epoch  1: Train Loss: 0.7516 | Val Loss: 0.2566 | Train Acc: 71.62% | Val Acc: 91.27%
+  * Epoch  2: Train Loss: 0.1918 | Val Loss: 0.1414 | Train Acc: 91.85% | Val Acc: 94.53%
+  * Epoch  3: Train Loss: 0.1404 | Val Loss: 0.0718 | Train Acc: 95.18% | Val Acc: 97.79%
+  * Epoch  4: Train Loss: 0.0815 | Val Loss: 0.0911 | Train Acc: 96.86% | Val Acc: 97.10%
+  * Epoch  5: Train Loss: 0.0644 | Val Loss: 0.0486 | Train Acc: 97.58% | Val Acc: 98.12%
+  * Epoch  6: Train Loss: 0.0373 | Val Loss: 0.0943 | Train Acc: 98.62% | Val Acc: 96.37%
+  * Epoch  7: Train Loss: 0.0489 | Val Loss: 0.0686 | Train Acc: 98.50% | Val Acc: 98.06%
+  * Epoch  8: Train Loss: 0.0245 | Val Loss: 0.0686 | Train Acc: 99.21% | Val Acc: 97.12%
+  * Epoch  9: Train Loss: 0.0200 | Val Loss: 0.0422 | Train Acc: 99.35% | Val Acc: 98.10%
+  * Epoch 10: Train Loss: 0.0225 | Val Loss: 0.0493 | Train Acc: 99.25% | Val Acc: 98.40%
+
+5. MULTI-CROP SCOPE & SCIENTIFIC INTEGRITY AUDIT
+----------------------------------------------------------------------------------------
+- Sugarcane                  : Fully trained and empirically verified under Option A Hybrid (98.68%).
+- Cotton                     : Codebase evaluates standalone DenseNet121 (98.44%) and ViT-B/16 (98.05%).
+                               Option A Hybrid model has NOT yet been trained for Cotton.
+                               No hybrid results fabricated; marked pending in Fig. 5.
+- Soybean                    : Codebase evaluates standalone DenseNet121 (74.40%) and ViT-B/16 (75.36%).
+                               Option A Hybrid model has NOT yet been trained for Soybean.
+                               No hybrid results fabricated; marked pending in Fig. 5.
+
+6. FIGURE INVENTORY & ARTIFACT TRACEABILITY (IEEE SUITE)
+----------------------------------------------------------------------------------------
+| Figure File                         | Description                                      | Source Artifact Traceability                           |
+|-------------------------------------|--------------------------------------------------|--------------------------------------------------------|
+| fig1_hybrid_model_architecture.png  | Option A Hybrid CNN+Transformer block diagram    | app/models/hybrid_model.py                             |
+| fig2_dataset_distribution.png       | Stratified Train/Val/Test counts per class       | outputs/splits/train_split.csv, val_split.csv, test.csv |
+| fig3_training_validation_curves.png | 2-panel Accuracy & Loss trajectories (10 Epochs) | outputs/figures/training_curves_hybrid.png              |
+| fig4_confusion_matrix.png           | Consolidated Test Confusion Matrix (N = 379)     | outputs/metrics/option_a_hybrid_model_test_metrics.json|
+| fig5_performance_comparison.png     | Test accuracy across supported crops (Sugarcane) | outputs/metrics/option_a_hybrid_model_test_metrics.json|
+| fig6_evaluation_metrics.png         | Macro P, R, F1, and Weighted F1 comparison       | outputs/metrics/option_a_hybrid_model_test_metrics.json|
+========================================================================================

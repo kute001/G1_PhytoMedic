@@ -1,0 +1,257 @@
+image_path,true_class,predicted_class,confidence,correct
+datasets/processed/test/bacterial_blight/bact300.jpg,Bacterial Blight,Bacterial Blight,0.9522,True
+datasets/processed/test/bacterial_blight/bact129.jpg,Bacterial Blight,Bacterial Blight,0.9934,True
+datasets/processed/test/bacterial_blight/bact362.jpg,Bacterial Blight,Bacterial Blight,0.9365,True
+datasets/processed/test/bacterial_blight/bact366.jpg,Bacterial Blight,Bacterial Blight,0.9579,True
+datasets/processed/test/bacterial_blight/bact155.jpg,Bacterial Blight,Bacterial Blight,0.9989,True
+datasets/processed/test/bacterial_blight/bact301.jpg,Bacterial Blight,Bacterial Blight,0.9819,True
+datasets/processed/test/bacterial_blight/bact306.jpg,Bacterial Blight,Bacterial Blight,0.984,True
+datasets/processed/test/bacterial_blight/bact64.jpg,Bacterial Blight,Bacterial Blight,0.98,True
+datasets/processed/test/bacterial_blight/bact220.jpg,Bacterial Blight,Bacterial Blight,0.999,True
+datasets/processed/test/bacterial_blight/bact224.jpg,Bacterial Blight,Bacterial Blight,0.9994,True
+datasets/processed/test/bacterial_blight/bact173.jpg,Bacterial Blight,Bacterial Blight,0.9128,True
+datasets/processed/test/bacterial_blight/bact177.jpg,Bacterial Blight,Bacterial Blight,0.9617,True
+datasets/processed/test/bacterial_blight/bact317.jpg,Bacterial Blight,Bacterial Blight,0.996,True
+datasets/processed/test/bacterial_blight/bact321.jpg,Bacterial Blight,Bacterial Blight,0.9966,True
+datasets/processed/test/bacterial_blight/bact227.jpg,Bacterial Blight,Bacterial Blight,0.9932,True
+datasets/processed/test/bacterial_blight/bact231.jpg,Bacterial Blight,Bacterial Blight,0.9969,True
+datasets/processed/test/bacterial_blight/bact128.jpg,Bacterial Blight,Bacterial Blight,0.9886,True
+datasets/processed/test/bacterial_blight/bact132.jpg,Bacterial Blight,Bacterial Blight,0.9973,True
+datasets/processed/test/bacterial_blight/bact25.jpg,Bacterial Blight,Bacterial Blight,0.997,True
+datasets/processed/test/bacterial_blight/bact430.jpg,Bacterial Blight,Bacterial Blight,0.805,True
+datasets/processed/test/bacterial_blight/bact434.jpg,Bacterial Blight,Bacterial Blight,0.9411,True
+datasets/processed/test/bacterial_blight/bact47.png,Bacterial Blight,Bacterial Blight,0.9811,True
+datasets/processed/test/bacterial_blight/bact52.png,Bacterial Blight,Bacterial Blight,0.9879,True
+datasets/processed/test/bacterial_blight/bact376.jpg,Bacterial Blight,Bacterial Blight,0.9979,True
+datasets/processed/test/bacterial_blight/bact417.png,Bacterial Blight,Bacterial Blight,0.9932,True
+datasets/processed/test/bacterial_blight/bact72.jpg,Bacterial Blight,Fusarium Wilt,0.727,False
+datasets/processed/test/bacterial_blight/bact73.jpg,Bacterial Blight,Fusarium Wilt,0.7587,False
+datasets/processed/test/bacterial_blight/bact205.png,Bacterial Blight,Bacterial Blight,0.9969,True
+datasets/processed/test/bacterial_blight/bact209.png,Bacterial Blight,Bacterial Blight,0.9942,True
+datasets/processed/test/bacterial_blight/bact339.jpg,Bacterial Blight,Bacterial Blight,0.9886,True
+datasets/processed/test/bacterial_blight/bact343.jpg,Bacterial Blight,Bacterial Blight,0.9976,True
+datasets/processed/test/bacterial_blight/bact331.jpg,Bacterial Blight,Bacterial Blight,0.9926,True
+datasets/processed/test/bacterial_blight/bact335.jpg,Bacterial Blight,Bacterial Blight,0.9877,True
+datasets/processed/test/bacterial_blight/bact440.jpg,Bacterial Blight,Bacterial Blight,0.9977,True
+datasets/processed/test/bacterial_blight/bact446.jpg,Bacterial Blight,Bacterial Blight,0.9948,True
+datasets/processed/test/bacterial_blight/bact165.jpg,Bacterial Blight,Bacterial Blight,0.9473,True
+datasets/processed/test/bacterial_blight/bact156.jpg,Bacterial Blight,Bacterial Blight,0.9986,True
+datasets/processed/test/bacterial_blight/bact2.jpg,Bacterial Blight,Bacterial Blight,0.9984,True
+datasets/processed/test/bacterial_blight/bact160.jpg,Bacterial Blight,Bacterial Blight,0.9878,True
+datasets/processed/test/bacterial_blight/bact164.jpg,Bacterial Blight,Bacterial Blight,0.9825,True
+datasets/processed/test/bacterial_blight/bact363.jpg,Bacterial Blight,Bacterial Blight,0.9787,True
+datasets/processed/test/bacterial_blight/bact367.jpg,Bacterial Blight,Bacterial Blight,0.9823,True
+datasets/processed/test/bacterial_blight/bact11.jpg,Bacterial Blight,Bacterial Blight,0.9982,True
+datasets/processed/test/bacterial_blight/bact17.jpg,Bacterial Blight,Bacterial Blight,0.998,True
+datasets/processed/test/bacterial_blight/bact21.jpg,Bacterial Blight,Bacterial Blight,0.9979,True
+datasets/processed/test/bacterial_blight/bact421.jpg,Bacterial Blight,Healthy,0.79,False
+datasets/processed/test/bacterial_blight/bact425.jpg,Bacterial Blight,Healthy,0.5999,False
+datasets/processed/test/bacterial_blight/bact412.png,Bacterial Blight,Bacterial Blight,0.9961,True
+datasets/processed/test/bacterial_blight/bact416.png,Bacterial Blight,Bacterial Blight,0.9951,True
+datasets/processed/test/bacterial_blight/bact228.jpg,Bacterial Blight,Bacterial Blight,0.9955,True
+datasets/processed/test/bacterial_blight/bact232.jpg,Bacterial Blight,Bacterial Blight,0.9992,True
+datasets/processed/test/bacterial_blight/bact6.jpg,Bacterial Blight,Bacterial Blight,0.9983,True
+datasets/processed/test/bacterial_blight/bact48.png,Bacterial Blight,Bacterial Blight,0.981,True
+datasets/processed/test/bacterial_blight/bact49.png,Bacterial Blight,Bacterial Blight,0.9854,True
+datasets/processed/test/bacterial_blight/bact69.jpg,Bacterial Blight,Bacterial Blight,0.7871,True
+datasets/processed/test/bacterial_blight/bact74.jpg,Bacterial Blight,Bacterial Blight,0.4309,True
+datasets/processed/test/bacterial_blight/bact41.jpg,Bacterial Blight,Bacterial Blight,0.998,True
+datasets/processed/test/bacterial_blight/bact39.jpg,Bacterial Blight,Bacterial Blight,0.9984,True
+datasets/processed/test/bacterial_blight/bact43.jpg,Bacterial Blight,Bacterial Blight,0.9993,True
+datasets/processed/test/bacterial_blight/bact272.jpg,Bacterial Blight,Bacterial Blight,0.998,True
+datasets/processed/test/bacterial_blight/bact276.jpg,Bacterial Blight,Bacterial Blight,0.9987,True
+datasets/processed/test/bacterial_blight/5586201.jpg,Bacterial Blight,Bacterial Blight,0.5931,True
+datasets/processed/test/bacterial_blight/bact291.jpg,Bacterial Blight,Healthy,0.6233,False
+datasets/processed/test/bacterial_blight/bact295.jpg,Bacterial Blight,Bacterial Blight,0.9947,True
+datasets/processed/test/bacterial_blight/bact436.jpg,Bacterial Blight,Bacterial Blight,0.9631,True
+datasets/processed/test/bacterial_blight/bact282.jpg,Bacterial Blight,Bacterial Blight,0.9215,True
+datasets/processed/test/bacterial_blight/bact286.jpg,Bacterial Blight,Bacterial Blight,0.975,True
+datasets/processed/test/healthy/h121.jpg,Healthy,Healthy,0.9989,True
+datasets/processed/test/healthy/h410.jpg,Healthy,Healthy,0.9708,True
+datasets/processed/test/healthy/h317.jpg,Healthy,Healthy,0.9995,True
+datasets/processed/test/healthy/h318.jpg,Healthy,Healthy,0.9995,True
+datasets/processed/test/healthy/h319.jpg,Healthy,Healthy,0.9995,True
+datasets/processed/test/healthy/h321.jpg,Healthy,Healthy,0.9995,True
+datasets/processed/test/healthy/h407.jpg,Healthy,Healthy,0.8092,True
+datasets/processed/test/healthy/h382.jpg,Healthy,Healthy,0.9064,True
+datasets/processed/test/healthy/h328.jpg,Healthy,Healthy,0.9994,True
+datasets/processed/test/healthy/h343.jpg,Healthy,Healthy,0.9994,True
+datasets/processed/test/healthy/h344.jpg,Healthy,Healthy,0.9994,True
+datasets/processed/test/healthy/h182.jpg,Healthy,Healthy,0.9996,True
+datasets/processed/test/healthy/h183.jpg,Healthy,Healthy,0.9996,True
+datasets/processed/test/healthy/h184.jpg,Healthy,Healthy,0.9996,True
+datasets/processed/test/healthy/h185.jpg,Healthy,Healthy,0.9996,True
+datasets/processed/test/healthy/h280.jpg,Healthy,Healthy,0.9998,True
+datasets/processed/test/healthy/h281.jpg,Healthy,Healthy,0.9998,True
+datasets/processed/test/healthy/h282.jpg,Healthy,Healthy,0.9998,True
+datasets/processed/test/healthy/h283.jpg,Healthy,Healthy,0.9998,True
+datasets/processed/test/healthy/h376.jpg,Healthy,Healthy,0.9976,True
+datasets/processed/test/healthy/h239.jpg,Healthy,Healthy,0.9997,True
+datasets/processed/test/healthy/h240.jpg,Healthy,Healthy,0.9997,True
+datasets/processed/test/healthy/h241.jpg,Healthy,Healthy,0.9997,True
+datasets/processed/test/healthy/h245.jpg,Healthy,Healthy,0.9997,True
+datasets/processed/test/healthy/h100.jpg,Healthy,Healthy,0.9998,True
+datasets/processed/test/healthy/h101.jpg,Healthy,Healthy,0.9998,True
+datasets/processed/test/healthy/h102.jpg,Healthy,Healthy,0.9998,True
+datasets/processed/test/healthy/h99.jpg,Healthy,Healthy,0.9998,True
+datasets/processed/test/healthy/h151.jpg,Healthy,Healthy,0.9976,True
+datasets/processed/test/healthy/h186.jpg,Healthy,Healthy,0.9979,True
+datasets/processed/test/healthy/h187.jpg,Healthy,Healthy,0.9979,True
+datasets/processed/test/healthy/h188.jpg,Healthy,Healthy,0.9979,True
+datasets/processed/test/healthy/h189.jpg,Healthy,Healthy,0.9979,True
+datasets/processed/test/healthy/h387.jpg,Healthy,Healthy,0.9758,True
+datasets/processed/test/healthy/h466.jpg,Healthy,Healthy,0.9554,True
+datasets/processed/test/healthy/h467.jpg,Healthy,Healthy,0.9554,True
+datasets/processed/test/healthy/h8.png,Healthy,Healthy,0.9918,True
+datasets/processed/test/healthy/h270.jpg,Healthy,Healthy,0.8984,True
+datasets/processed/test/healthy/h330.jpg,Healthy,Healthy,0.9976,True
+datasets/processed/test/healthy/h331.jpg,Healthy,Healthy,0.9976,True
+datasets/processed/test/healthy/h332.jpg,Healthy,Healthy,0.9976,True
+datasets/processed/test/healthy/h106.jpg,Healthy,Healthy,0.9994,True
+datasets/processed/test/healthy/h107.jpg,Healthy,Healthy,0.9994,True
+datasets/processed/test/healthy/h108.jpg,Healthy,Healthy,0.9994,True
+datasets/processed/test/healthy/h109.jpg,Healthy,Healthy,0.9994,True
+datasets/processed/test/healthy/h36.jpg,Healthy,Healthy,0.9968,True
+datasets/processed/test/healthy/h37.jpg,Healthy,Healthy,0.9968,True
+datasets/processed/test/healthy/h38.jpg,Healthy,Healthy,0.9968,True
+datasets/processed/test/healthy/h39.jpg,Healthy,Healthy,0.9981,True
+datasets/processed/test/healthy/h40.jpg,Healthy,Healthy,0.9981,True
+datasets/processed/test/healthy/h41.jpg,Healthy,Healthy,0.9981,True
+datasets/processed/test/healthy/h42.jpg,Healthy,Healthy,0.9981,True
+datasets/processed/test/healthy/h226.jpg,Healthy,Healthy,0.999,True
+datasets/processed/test/healthy/h227.jpg,Healthy,Healthy,0.999,True
+datasets/processed/test/healthy/h228.jpg,Healthy,Healthy,0.999,True
+datasets/processed/test/healthy/h229.jpg,Healthy,Healthy,0.999,True
+datasets/processed/test/healthy/h230.jpg,Healthy,Healthy,0.9969,True
+datasets/processed/test/healthy/h231.jpg,Healthy,Healthy,0.9969,True
+datasets/processed/test/healthy/h232.jpg,Healthy,Healthy,0.9969,True
+datasets/processed/test/healthy/h235.jpg,Healthy,Healthy,0.9969,True
+datasets/processed/test/healthy/h3488.jpg,Healthy,Healthy,0.9406,True
+datasets/processed/test/healthy/h388.jpg,Healthy,Healthy,0.9406,True
+datasets/processed/test/healthy/h427.jpg,Healthy,Healthy,0.9406,True
+datasets/processed/test/healthy/h498.jpg,Healthy,Healthy,0.9406,True
+datasets/processed/test/fusarium_wilt/done3.jpg,Fusarium Wilt,Fusarium Wilt,0.9988,True
+datasets/processed/test/fusarium_wilt/fus287.jpg,Fusarium Wilt,Fusarium Wilt,0.9827,True
+datasets/processed/test/fusarium_wilt/fus291.jpg,Fusarium Wilt,Fusarium Wilt,0.9739,True
+datasets/processed/test/fusarium_wilt/fus329.jpg,Fusarium Wilt,Fusarium Wilt,0.9874,True
+datasets/processed/test/fusarium_wilt/fus330.jpg,Fusarium Wilt,Fusarium Wilt,0.9873,True
+datasets/processed/test/fusarium_wilt/fus215.jpg,Fusarium Wilt,Fusarium Wilt,0.7263,True
+datasets/processed/test/fusarium_wilt/fus164.jpg,Fusarium Wilt,Fusarium Wilt,0.9995,True
+datasets/processed/test/fusarium_wilt/fus143.jpg,Fusarium Wilt,Fusarium Wilt,0.9998,True
+datasets/processed/test/fusarium_wilt/fus307.jpg,Fusarium Wilt,Fusarium Wilt,0.4898,True
+datasets/processed/test/fusarium_wilt/fus98.jpg,Fusarium Wilt,Fusarium Wilt,0.9899,True
+datasets/processed/test/fusarium_wilt/fus147.png,Fusarium Wilt,Fusarium Wilt,0.9982,True
+datasets/processed/test/fusarium_wilt/fus335.jpg,Fusarium Wilt,Fusarium Wilt,0.9948,True
+datasets/processed/test/fusarium_wilt/fus339.jpg,Fusarium Wilt,Fusarium Wilt,0.9921,True
+datasets/processed/test/fusarium_wilt/fus237.jpg,Fusarium Wilt,Fusarium Wilt,0.8432,True
+datasets/processed/test/fusarium_wilt/fus241.jpg,Fusarium Wilt,Fusarium Wilt,0.7237,True
+datasets/processed/test/fusarium_wilt/fus257.jpg,Fusarium Wilt,Fusarium Wilt,0.9812,True
+datasets/processed/test/fusarium_wilt/fus261.jpg,Fusarium Wilt,Fusarium Wilt,0.9683,True
+datasets/processed/test/fusarium_wilt/fus272.jpg,Fusarium Wilt,Fusarium Wilt,0.9704,True
+datasets/processed/test/fusarium_wilt/fus276.jpg,Fusarium Wilt,Fusarium Wilt,0.9881,True
+datasets/processed/test/fusarium_wilt/fus199.jpg,Fusarium Wilt,Fusarium Wilt,0.8421,True
+datasets/processed/test/fusarium_wilt/fus203.jpg,Fusarium Wilt,Fusarium Wilt,0.7785,True
+datasets/processed/test/fusarium_wilt/fus226.jpg,Fusarium Wilt,Fusarium Wilt,0.9793,True
+datasets/processed/test/fusarium_wilt/done5.jpg,Fusarium Wilt,Fusarium Wilt,0.9497,True
+datasets/processed/test/fusarium_wilt/fus33.jpg,Fusarium Wilt,Fusarium Wilt,0.9497,True
+datasets/processed/test/fusarium_wilt/fus37.jpg,Fusarium Wilt,Fusarium Wilt,0.9515,True
+datasets/processed/test/fusarium_wilt/fus95.jpg,Fusarium Wilt,Fusarium Wilt,0.9992,True
+datasets/processed/test/fusarium_wilt/fus384.jpg,Fusarium Wilt,Fusarium Wilt,0.997,True
+datasets/processed/test/fusarium_wilt/fus103.jpg,Fusarium Wilt,Fusarium Wilt,0.9907,True
+datasets/processed/test/fusarium_wilt/fus107.jpg,Fusarium Wilt,Fusarium Wilt,0.992,True
+datasets/processed/test/fusarium_wilt/fus94.jpg,Fusarium Wilt,Fusarium Wilt,0.9991,True
+datasets/processed/test/fusarium_wilt/fus353.jpg,Fusarium Wilt,Fusarium Wilt,0.9928,True
+datasets/processed/test/fusarium_wilt/fus357.jpg,Fusarium Wilt,Fusarium Wilt,0.9974,True
+datasets/processed/test/fusarium_wilt/fus304.jpg,Fusarium Wilt,Fusarium Wilt,0.5021,True
+datasets/processed/test/fusarium_wilt/fus305.jpg,Fusarium Wilt,Fusarium Wilt,0.4926,True
+datasets/processed/test/fusarium_wilt/fus108.jpg,Fusarium Wilt,Fusarium Wilt,0.9994,True
+datasets/processed/test/fusarium_wilt/fus122.jpg,Fusarium Wilt,Fusarium Wilt,0.9631,True
+datasets/processed/test/fusarium_wilt/fus126.jpg,Fusarium Wilt,Fusarium Wilt,0.8653,True
+datasets/processed/test/fusarium_wilt/fus296.jpg,Fusarium Wilt,Fusarium Wilt,0.9333,True
+datasets/processed/test/fusarium_wilt/fus11.jpg,Fusarium Wilt,Fusarium Wilt,0.997,True
+datasets/processed/test/fusarium_wilt/fus14.jpg,Fusarium Wilt,Fusarium Wilt,0.9941,True
+datasets/processed/test/fusarium_wilt/fus313.JPG,Fusarium Wilt,Fusarium Wilt,0.9355,True
+datasets/processed/test/fusarium_wilt/fus317.JPG,Fusarium Wilt,Fusarium Wilt,0.9695,True
+datasets/processed/test/fusarium_wilt/fus368.jpg,Fusarium Wilt,Fusarium Wilt,0.9585,True
+datasets/processed/test/fusarium_wilt/fus372.jpg,Fusarium Wilt,Fusarium Wilt,0.9594,True
+datasets/processed/test/fusarium_wilt/fus219.png,Fusarium Wilt,Fusarium Wilt,0.9757,True
+datasets/processed/test/fusarium_wilt/fus118.jpg,Fusarium Wilt,Fusarium Wilt,0.9914,True
+datasets/processed/test/fusarium_wilt/fus201.jpg,Fusarium Wilt,Fusarium Wilt,0.4228,True
+datasets/processed/test/fusarium_wilt/fus205.jpg,Fusarium Wilt,Fusarium Wilt,0.4867,True
+datasets/processed/test/fusarium_wilt/done20.jpg,Fusarium Wilt,Fusarium Wilt,0.7279,True
+datasets/processed/test/fusarium_wilt/fus198.jpg,Fusarium Wilt,Fusarium Wilt,0.7279,True
+datasets/processed/test/fusarium_wilt/fus202.jpg,Fusarium Wilt,Fusarium Wilt,0.7674,True
+datasets/processed/test/fusarium_wilt/fus166.jpg,Fusarium Wilt,Fusarium Wilt,0.9978,True
+datasets/processed/test/fusarium_wilt/fus113.jpg,Fusarium Wilt,Fusarium Wilt,0.9655,True
+datasets/processed/test/fusarium_wilt/fus176.jpg,Fusarium Wilt,Fusarium Wilt,0.9979,True
+datasets/processed/test/fusarium_wilt/fus180.jpg,Fusarium Wilt,Fusarium Wilt,0.9971,True
+datasets/processed/test/fusarium_wilt/fus197.jpg,Fusarium Wilt,Fusarium Wilt,0.923,True
+datasets/processed/test/fusarium_wilt/fus90.jpg,Fusarium Wilt,Fusarium Wilt,0.8456,True
+datasets/processed/test/fusarium_wilt/fus73.jpg,Fusarium Wilt,Fusarium Wilt,0.9893,True
+datasets/processed/test/fusarium_wilt/fus77.jpg,Fusarium Wilt,Fusarium Wilt,0.9947,True
+datasets/processed/test/fusarium_wilt/fus165.jpg,Fusarium Wilt,Fusarium Wilt,0.9992,True
+datasets/processed/test/fusarium_wilt/fus141.jpg,Fusarium Wilt,Fusarium Wilt,0.9997,True
+datasets/processed/test/fusarium_wilt/fus229.png,Fusarium Wilt,Fusarium Wilt,0.968,True
+datasets/processed/test/fusarium_wilt/fus88.jpg,Fusarium Wilt,Fusarium Wilt,0.5777,True
+datasets/processed/test/curl_virus/curl33.jpg,Curl Virus,Curl Virus,0.9542,True
+datasets/processed/test/curl_virus/curl292.jpg,Curl Virus,Curl Virus,0.9981,True
+datasets/processed/test/curl_virus/curl296.jpg,Curl Virus,Curl Virus,0.9995,True
+datasets/processed/test/curl_virus/curl328.jpg,Curl Virus,Curl Virus,0.9927,True
+datasets/processed/test/curl_virus/curl332.jpg,Curl Virus,Curl Virus,0.994,True
+datasets/processed/test/curl_virus/curl388.jpg,Curl Virus,Curl Virus,0.9882,True
+datasets/processed/test/curl_virus/curl392.jpg,Curl Virus,Curl Virus,0.9918,True
+datasets/processed/test/curl_virus/curl295.jpg,Curl Virus,Curl Virus,0.9964,True
+datasets/processed/test/curl_virus/curl264.jpg,Curl Virus,Curl Virus,0.9975,True
+datasets/processed/test/curl_virus/curl_1.jpg,Curl Virus,Curl Virus,0.9964,True
+datasets/processed/test/curl_virus/curl357.jpg,Curl Virus,Curl Virus,0.9996,True
+datasets/processed/test/curl_virus/curl361.jpg,Curl Virus,Curl Virus,0.9996,True
+datasets/processed/test/curl_virus/curl376.jpg,Curl Virus,Curl Virus,0.9748,True
+datasets/processed/test/curl_virus/curl57.jpg,Curl Virus,Curl Virus,0.9748,True
+datasets/processed/test/curl_virus/curl352.jpg,Curl Virus,Curl Virus,0.9998,True
+datasets/processed/test/curl_virus/curl422.jpg,Curl Virus,Curl Virus,0.9629,True
+datasets/processed/test/curl_virus/curl149.jpg,Curl Virus,Curl Virus,0.9765,True
+datasets/processed/test/curl_virus/curl12.jpg,Curl Virus,Curl Virus,0.9657,True
+datasets/processed/test/curl_virus/curl395.jpg,Curl Virus,Curl Virus,0.9653,True
+datasets/processed/test/curl_virus/curl399.jpg,Curl Virus,Curl Virus,0.9606,True
+datasets/processed/test/curl_virus/curl9.jpg,Curl Virus,Curl Virus,0.9959,True
+datasets/processed/test/curl_virus/curl340.jpg,Curl Virus,Curl Virus,0.9998,True
+datasets/processed/test/curl_virus/curl185.jpg,Curl Virus,Curl Virus,0.9932,True
+datasets/processed/test/curl_virus/curl330.jpg,Curl Virus,Curl Virus,0.9966,True
+datasets/processed/test/curl_virus/curl334.jpg,Curl Virus,Curl Virus,0.995,True
+datasets/processed/test/curl_virus/curl390.jpg,Curl Virus,Curl Virus,0.9962,True
+datasets/processed/test/curl_virus/curl394.jpg,Curl Virus,Curl Virus,0.9952,True
+datasets/processed/test/curl_virus/curl47.png,Curl Virus,Curl Virus,0.7672,True
+datasets/processed/test/curl_virus/curl24.jpg,Curl Virus,Curl Virus,0.9987,True
+datasets/processed/test/curl_virus/curl339.jpg,Curl Virus,Curl Virus,0.9984,True
+datasets/processed/test/curl_virus/curl188.jpg,Curl Virus,Curl Virus,0.9903,True
+datasets/processed/test/curl_virus/curl194.jpg,Curl Virus,Curl Virus,0.9952,True
+datasets/processed/test/curl_virus/curl308.jpg,Curl Virus,Curl Virus,0.9879,True
+datasets/processed/test/curl_virus/curl312.jpg,Curl Virus,Curl Virus,0.9948,True
+datasets/processed/test/curl_virus/curl92.jpg,Curl Virus,Curl Virus,0.9879,True
+datasets/processed/test/curl_virus/curl98.jpg,Curl Virus,Curl Virus,0.9894,True
+datasets/processed/test/curl_virus/curl280.jpg,Curl Virus,Curl Virus,0.9413,True
+datasets/processed/test/curl_virus/curl269.jpg,Curl Virus,Curl Virus,0.9148,True
+datasets/processed/test/curl_virus/curl58.jpg,Curl Virus,Curl Virus,0.9995,True
+datasets/processed/test/curl_virus/curl270.jpg,Curl Virus,Curl Virus,0.9807,True
+datasets/processed/test/curl_virus/curl418.png,Curl Virus,Curl Virus,0.7532,True
+datasets/processed/test/curl_virus/curl309.jpg,Curl Virus,Curl Virus,0.9955,True
+datasets/processed/test/curl_virus/curl313.jpg,Curl Virus,Curl Virus,0.998,True
+datasets/processed/test/curl_virus/curl93.jpg,Curl Virus,Curl Virus,0.9955,True
+datasets/processed/test/curl_virus/curl94.jpg,Curl Virus,Curl Virus,0.9935,True
+datasets/processed/test/curl_virus/Curl177.png,Curl Virus,Curl Virus,0.9907,True
+datasets/processed/test/curl_virus/Curl178.png,Curl Virus,Curl Virus,0.9918,True
+datasets/processed/test/curl_virus/curl100.jpg,Curl Virus,Curl Virus,0.9776,True
+datasets/processed/test/curl_virus/curl99.jpg,Curl Virus,Curl Virus,0.9513,True
+datasets/processed/test/curl_virus/curl341.jpg,Curl Virus,Curl Virus,0.9921,True
+datasets/processed/test/curl_virus/curl417.png,Curl Virus,Curl Virus,0.9405,True
+datasets/processed/test/curl_virus/curl325.jpg,Curl Virus,Curl Virus,0.9986,True
+datasets/processed/test/curl_virus/curl243.jpg,Curl Virus,Curl Virus,0.9236,True
+datasets/processed/test/curl_virus/curl249 - Copy.jpg,Curl Virus,Curl Virus,0.9836,True
+datasets/processed/test/curl_virus/curl249.jpg,Curl Virus,Curl Virus,0.9836,True
+datasets/processed/test/curl_virus/curl155.jpg,Curl Virus,Curl Virus,0.9984,True
+datasets/processed/test/curl_virus/curl160.jpg,Curl Virus,Curl Virus,0.9991,True
+datasets/processed/test/curl_virus/curl214.jpg,Curl Virus,Curl Virus,0.9984,True
+datasets/processed/test/curl_virus/curl427.jpg,Curl Virus,Curl Virus,0.9935,True
+datasets/processed/test/curl_virus/curl83.jpg,Curl Virus,Curl Virus,0.9994,True
+datasets/processed/test/curl_virus/curl88.jpg,Curl Virus,Curl Virus,0.999,True
+datasets/processed/test/curl_virus/curl89.jpg,Curl Virus,Curl Virus,0.9993,True

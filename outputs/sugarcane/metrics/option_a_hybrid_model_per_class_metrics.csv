@@ -1,0 +1,6 @@
+Class Index,Class Name,Support (Total),Correct Predictions,Accuracy,Precision,Recall,F1-Score
+0,Healthy,79,79,1.0,1.0,1.0,1.0
+1,Mosaic,69,68,0.9855,0.9855,0.9855,0.9855
+2,RedRot,78,77,0.9872,0.9872,0.9872,0.9872
+3,Rust,77,76,0.987,0.987,0.987,0.987
+4,Yellow,76,74,0.9737,0.9737,0.9737,0.9737

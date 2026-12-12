@@ -1,0 +1,21 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Frontend dependencies
+node_modules/
+.next/
+dist/
+build/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+
+# Training data and temporary files
+datasets/
+checkpoints/
+.ipynb_checkpoints/

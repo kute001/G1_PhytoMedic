@@ -1,0 +1,57 @@
+# PhytoMedic Cotton Disease Model Training Configuration
+# Reproducible baseline & vision transformer training parameters
+
+experiment:
+  random_seed: 42
+  device: "auto"  # "cuda", "cpu", or "auto"
+  save_dir: "models"
+  outputs_dir: "outputs"
+
+dataset:
+  dataset_path: "datasets"
+  raw_path: "datasets/raw/cotton"
+  metadata_path: "datasets/metadata"
+  processed_path: "datasets/processed"
+  train_csv: "datasets/metadata/train.csv"
+  val_csv: "datasets/metadata/validation.csv"
+  test_csv: "datasets/metadata/test.csv"
+  class_mapping: "datasets/metadata/class_mapping.json"
+  num_classes: 4
+  image_size: 224
+
+augmentation:
+  random_crop_scale: [0.8, 1.0]
+  horizontal_flip_prob: 0.5
+  rotation_degrees: 15
+  color_jitter:
+    brightness: 0.1
+    contrast: 0.1
+    saturation: 0.1
+  normalization:
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+
+models:
+  densenet121:
+    model_name: "densenet121"
+    architecture: "DenseNet121"
+    pretrained: true
+    batch_size: 32
+    epochs: 7
+    learning_rate: 0.0003
+    head_learning_rate: 0.001
+    weight_decay: 0.0001
+    early_stopping_patience: 4
+    min_lr: 0.00001
+
+  vit_b_16:
+    model_name: "vit_b_16"
+    architecture: "ViT-B/16"
+    pretrained: true
+    batch_size: 32
+    epochs: 7
+    learning_rate: 0.00005
+    head_learning_rate: 0.0005
+    weight_decay: 0.0001
+    early_stopping_patience: 4
+    min_lr: 0.000005
